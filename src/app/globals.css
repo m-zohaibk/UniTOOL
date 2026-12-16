@@ -135,3 +135,44 @@ body{overflow-x:hidden;background:#05070f}
 @keyframes rise-in { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: none; } }
 main section { animation: rise-in .8s cubic-bezier(.22,1,.36,1) both; }
 @media (prefers-reduced-motion: reduce) { main section { animation: none; } }
+
+/* ---- Motion graphics layer (2026-12-16) ---- */
+@property --beam-a { syntax:'<angle>'; initial-value:0deg; inherits:false; }
+.scroll-progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;transform-origin:0 50%;background:linear-gradient(90deg,#6366f1,#a855f7,#ec4899,#22d3ee);box-shadow:0 0 14px rgba(168,85,247,.8)}
+.aurora-orb{position:absolute;bottom:-30vw;left:32vw;width:55vw;height:55vw;border-radius:9999px;filter:blur(100px);opacity:.28;background:radial-gradient(circle,#0891b2,#2563eb 48%,transparent 70%);animation:drift 26s ease-in-out infinite alternate-reverse}
+.particles{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.particle{position:absolute;border-radius:9999px;background:radial-gradient(circle,#fff,#a5b4fc 55%,transparent 72%);box-shadow:0 0 10px 2px rgba(165,180,252,.55);animation:twinkle-float 8s ease-in-out infinite}
+@keyframes twinkle-float{0%,100%{transform:translateY(10px) scale(.65);opacity:.25}35%{opacity:1}55%{transform:translateY(-26px) translateX(8px) scale(1.25);opacity:.85}75%{opacity:.45}}
+.phone-stage{transition:transform .45s cubic-bezier(.22,1,.36,1);transform-style:preserve-3d;will-change:transform}
+.conic-ring{position:absolute;left:50%;top:50%;width:min(88vw,34rem);aspect-ratio:1;translate:-50% -50%;border-radius:9999px;pointer-events:none;background:conic-gradient(from 0deg,transparent 0 62%,rgba(99,102,241,.75) 76%,rgba(236,72,153,.85) 86%,transparent 100%);-webkit-mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));mask:radial-gradient(farthest-side,transparent calc(100% - 3px),#000 calc(100% - 2px));animation:spin-ring 14s linear infinite;opacity:.8}
+.conic-ring-2{width:min(96vw,40rem);animation:spin-ring-rev 22s linear infinite;opacity:.35}
+@keyframes spin-ring{to{rotate:360deg}}
+@keyframes spin-ring-rev{to{rotate:-360deg}}
+.animate-marquee-reverse{animation:marquee-rev 38s linear infinite}
+@keyframes marquee-rev{from{transform:translateX(-50%)}to{transform:translateX(0)}}
+.marquee-wrap:hover .animate-marquee-reverse{animation-play-state:paused}
+.section-title{position:relative;display:inline-block}
+.section-title::after{content:"";position:absolute;left:50%;bottom:-.35rem;height:3px;width:64%;translate:-50% 0;border-radius:9999px;background:linear-gradient(90deg,transparent,#6366f1,#ec4899,transparent);background-size:200% auto;animation:shine 5s linear infinite}
+.spotlight::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;opacity:0;transition:opacity .35s;background:radial-gradient(320px circle at var(--mx,50%) var(--my,50%),rgba(165,180,252,.20),rgba(236,72,153,.07) 42%,transparent 68%)}
+.spotlight:hover::before{opacity:1}
+.border-beam::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;background:conic-gradient(from var(--beam-a),transparent 0 78%,rgba(165,180,252,.9) 88%,rgba(236,72,153,.9) 94%,transparent 100%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);mask-composite:exclude;opacity:0;transition:opacity .35s}
+.border-beam:hover::after{opacity:1;animation:beam-spin 2.4s linear infinite}
+@keyframes beam-spin{to{--beam-a:360deg}}
+.icon-pop{transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.group:hover .icon-pop{transform:translateY(-4px) rotate(-6deg) scale(1.12)}
+.btn-shine{position:relative;overflow:hidden;isolation:isolate}
+.btn-shine::after{content:"";position:absolute;inset:-40% auto -40% -30%;width:45%;rotate:18deg;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:translateX(-180%);transition:transform .7s ease;pointer-events:none}
+.btn-shine:hover::after{transform:translateX(420%)}
+.btn-shine:active{transform:scale(.97)}
+.faq-item summary{transition:color .25s}
+.faq-item summary:hover{color:#c7d2fe}
+.faq-item[open] .faq-answer{animation:faq-in .45s cubic-bezier(.22,1,.36,1) both}
+@keyframes faq-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
+.back-top{position:fixed;right:1.1rem;bottom:1.1rem;z-index:70;display:grid;place-items:center;width:2.9rem;height:2.9rem;border-radius:9999px;color:#fff;background:linear-gradient(135deg,#6366f1,#d946ef);box-shadow:0 14px 34px -10px rgba(168,85,247,.75);opacity:0;pointer-events:none;transform:translateY(14px) scale(.9);transition:opacity .3s,transform .3s}
+.back-top-show{opacity:1;pointer-events:auto;transform:none}
+.back-top:hover{transform:translateY(-3px) scale(1.06)}
+@media (prefers-reduced-motion:reduce){
+ .aurora-orb,.particle,.conic-ring,.animate-marquee-reverse,.section-title::after,.border-beam:hover::after,.faq-item[open] .faq-answer{animation:none!important}
+ .phone-stage,.icon-pop,.btn-shine::after,.back-top{transition:none!important}
+ .particle{opacity:.35}
+}

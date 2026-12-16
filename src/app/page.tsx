@@ -1,11 +1,12 @@
 'use client';
 
 import Image from 'next/image';
-import { motion, useReducedMotion } from 'framer-motion';
+import { motion, useReducedMotion, useScroll, useSpring } from 'framer-motion';
+import { useEffect, useRef, useState } from 'react';
 import {
   Download, MessageCircle, Play, Film, MessagesSquare, Lock,
   FileText, Image as ImageIcon, Sparkles, Calculator, Images,
-  Check, ShieldCheck, Zap, Smartphone, ChevronDown, ArrowRight, Star,
+  Check, ShieldCheck, Zap, Smartphone, ChevronDown, ArrowRight, Star, ArrowUp,
 } from 'lucide-react';
 
 const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
@@ -55,6 +56,59 @@ const socials = [
 
 const marquee = ['Video Saver','Status Saver','Private Vault','PDF Tools','AI Writer','Background Remover','Maths Solver','Enhance Images','Wallpapers','Ringtones','Mini Games','Age Calculator'];
 
+const particles = Array.from({ length: 30 }, (_, i) => ({
+  left: `${(i * 37 + 11) % 100}%`,
+  top: `${(i * 53 + 7) % 88}%`,
+  size: 2 + (i % 4),
+  delay: `${(i % 10) * 0.7}s`,
+  duration: `${6 + (i % 7)}s`,
+}));
+
+function CountUp99() {
+  const ref = useRef<HTMLSpanElement>(null);
+  const reduce = useReducedMotion();
+  const [value, setValue] = useState(99);
+  useEffect(() => {
+    if (reduce || !ref.current) return;
+    let raf = 0; let started = false;
+    const io = new IntersectionObserver(([e]) => {
+      if (!e.isIntersecting || started) return;
+      started = true;
+      const t0 = performance.now();
+      const tick = (t: number) => {
+        const k = Math.min(1, (t - t0) / 1400);
+        setValue(Math.round(99 * (1 - Math.pow(1 - k, 3))));
+        if (k < 1) raf = requestAnimationFrame(tick);
+      };
+      raf = requestAnimationFrame(tick);
+    }, { threshold: 0.4 });
+    io.observe(ref.current);
+    return () => { io.disconnect(); cancelAnimationFrame(raf); };
+  }, [reduce]);
+  return <span ref={ref}>{value}+</span>;
+}
+
+function spotlight(e: React.MouseEvent<HTMLElement>) {
+  const r = e.currentTarget.getBoundingClientRect();
+  e.currentTarget.style.setProperty('--mx', `${e.clientX - r.left}px`);
+  e.currentTarget.style.setProperty('--my', `${e.clientY - r.top}px`);
+}
+
+function BackToTop() {
+  const [show, setShow] = useState(false);
+  useEffect(() => {
+    const on = () => setShow(window.scrollY > 900);
+    on(); window.addEventListener('scroll', on, { passive: true });
+    return () => window.removeEventListener('scroll', on);
+  }, []);
+  return (
+    <a href="#" aria-label="Back to top"
+      className={`back-top ${show ? 'back-top-show' : ''}`}>
+      <ArrowUp className="h-5 w-5" aria-hidden />
+    </a>
+  );
+}
+
 function Reveal({ children, delay = 0, className }: { children: React.ReactNode; delay?: number; className?: string }) {
   const reduce = useReducedMotion();
   return (
@@ -72,7 +126,7 @@ function SectionHead({ eyebrow, title, sub }: { eyebrow: string; title: string; 
   return (
     <Reveal className="mx-auto max-w-2xl text-center">
       <p className="text-xs font-bold uppercase tracking-[0.3em] text-indigo-300">{eyebrow}</p>
-      <h2 className="mt-3 text-3xl font-bold tracking-tight sm:text-5xl">{title}</h2>
+      <h2 className="section-title mt-3 text-3xl font-bold tracking-tight sm:text-5xl">{title}</h2>
       {sub && <p className="mt-4 text-muted-foreground">{sub}</p>}
     </Reveal>
   );
@@ -80,6 +134,14 @@ function SectionHead({ eyebrow, title, sub }: { eyebrow: string; title: string; 
 
 export default function Home() {
   const reduce = useReducedMotion();
+  const { scrollYProgress } = useScroll();
+  const progress = useSpring(scrollYProgress, { stiffness: 120, damping: 26, mass: 0.4 });
+  const [tilt, setTilt] = useState({ x: 0, y: 0 });
+  const onHeroMove = (e: React.MouseEvent<HTMLElement>) => {
+    if (reduce || window.matchMedia('(pointer: coarse)').matches) return;
+    const r = e.currentTarget.getBoundingClientRect();
+    setTilt({ x: ((e.clientX - r.left) / r.width - 0.5) * 10, y: ((e.clientY - r.top) / r.height - 0.5) * -8 });
+  };
   const faqSchema = {
     '@context': 'https://schema.org',
     '@type': 'FAQPage',
@@ -97,7 +159,8 @@ export default function Home() {
   return (
     <main className="relative min-h-screen overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
-      <div className="aurora" aria-hidden />
+      <motion.div className="scroll-progress" style={{ scaleX: progress }} aria-hidden />
+      <div className="aurora" aria-hidden><span className="aurora-orb" /></div>
       <div className="grid-bg" aria-hidden />
       <div className="grain" aria-hidden />
 
@@ -123,14 +186,15 @@ export default function Home() {
       </header>
 
       {/* HERO */}
-      <section className="relative mx-auto max-w-6xl px-4 pb-10 pt-16 text-center sm:pt-24">
+      <section onMouseMove={onHeroMove} onMouseLeave={() => setTilt({ x: 0, y: 0 })} className="relative mx-auto max-w-6xl px-4 pb-10 pt-16 text-center sm:pt-24">
+        <div className="particles" aria-hidden>{particles.map((pt, i) => <span key={i} className="particle" style={{ left: pt.left, top: pt.top, width: pt.size, height: pt.size, animationDelay: pt.delay, animationDuration: pt.duration }} />)}</div>
         <div className="pointer-events-none absolute left-1/2 top-24 h-72 w-[42rem] max-w-full -translate-x-1/2 rounded-full bg-indigo-600/30 blur-[110px]" aria-hidden />
         <motion.p {...fadeUp(0)} className="relative inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium text-white/75 backdrop-blur">
           <span className="relative flex h-2 w-2"><span className="absolute h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" /><span className="h-2 w-2 rounded-full bg-emerald-400" /></span>
           <Smartphone className="h-3.5 w-3.5" /> Android · Version 1.8.20 · Free on Google Play
         </motion.p>
         <motion.h1 {...fadeUp(0.1)} className="relative mx-auto mt-7 max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-7xl">
-          UniTool: <span className="text-shine">99+ Tools</span><br />in One App
+          UniTool: <span className="text-shine"><CountUp99 /> Tools</span><br />in One App
         </motion.h1>
         <motion.p {...fadeUp(0.2)} className="relative mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
           Stop installing a different app for every little task. UniTool packs a video saver,
@@ -139,12 +203,12 @@ export default function Home() {
         </motion.p>
         <motion.div {...fadeUp(0.3)} className="relative mt-9 flex flex-wrap justify-center gap-3.5">
           <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
-            className="btn-glow group inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 px-7 py-3.5 font-semibold text-white shadow-2xl shadow-indigo-600/40 transition hover:scale-[1.04]">
+            className="btn-glow btn-shine group inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 px-7 py-3.5 font-semibold text-white shadow-2xl shadow-indigo-600/40 transition hover:scale-[1.04]">
             <Download className="h-5 w-5 transition group-hover:translate-y-0.5" /> Download on Google Play
             <ArrowRight className="h-4 w-4 transition group-hover:translate-x-1" />
           </a>
           <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
-            className="inline-flex items-center gap-2.5 rounded-2xl border border-white/15 bg-white/5 px-7 py-3.5 font-semibold backdrop-blur transition hover:border-emerald-300/40 hover:bg-emerald-400/10">
+            className="btn-shine inline-flex items-center gap-2.5 rounded-2xl border border-white/15 bg-white/5 px-7 py-3.5 font-semibold backdrop-blur transition hover:-translate-y-0.5 hover:border-emerald-300/40 hover:bg-emerald-400/10">
             <MessageCircle className="h-5 w-5 text-emerald-300" /> WhatsApp Channel
           </a>
         </motion.div>
@@ -155,7 +219,10 @@ export default function Home() {
         </motion.ul>
 
         {/* Phone fan */}
-        <motion.div {...fadeUp(0.5)} className="relative mx-auto mt-16 flex max-w-3xl items-end justify-center">
+        <motion.div {...fadeUp(0.5)} className="phone-stage relative mx-auto mt-16 flex max-w-3xl items-end justify-center"
+          style={{ transform: `perspective(1200px) rotateY(${tilt.x}deg) rotateX(${tilt.y}deg)` }}>
+          <div className="conic-ring" aria-hidden />
+          <div className="conic-ring conic-ring-2" aria-hidden />
           <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-[36rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-fuchsia-600/25 blur-[100px]" aria-hidden />
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '-7deg', animationDelay: '0.8s' } as React.CSSProperties}>
             <Image src="/screenshots/02_media.webp" alt="UniTool media tools including video saver and status saver" width={720} height={1280} className="w-full" />
@@ -180,6 +247,16 @@ export default function Home() {
         </div>
       </div>
 
+      <div className="marquee-wrap relative overflow-hidden border-b border-white/10 bg-white/[0.02] py-3 [mask-image:linear-gradient(90deg,transparent,black_12%,black_88%,transparent)]" aria-hidden>
+        <div className="animate-marquee-reverse flex w-max items-center gap-8 pr-8">
+          {[...marquee].reverse().concat([...marquee].reverse()).map((name, i) => (
+            <span key={i} className="flex items-center gap-8 whitespace-nowrap text-xs font-semibold uppercase tracking-widest text-indigo-200/40">
+              {name} <Sparkles className="h-3.5 w-3.5 text-fuchsia-300/60" />
+            </span>
+          ))}
+        </div>
+      </div>
+
       {/* TOOLS BENTO */}
       <section id="tools" className="mx-auto max-w-6xl scroll-mt-28 px-4 py-24">
         <SectionHead eyebrow="The Toolbox" title="Everyday tools, one toolbox"
@@ -187,9 +264,9 @@ export default function Home() {
         <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {tools.map((t, i) => (
             <Reveal key={t.title} delay={(i % 4) * 0.08} className={t.span}>
-              <article className="card-glow group relative h-full overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur">
+              <article onMouseMove={spotlight} className="card-glow spotlight border-beam group relative h-full overflow-hidden rounded-3xl border border-white/10 bg-white/[0.04] p-6 backdrop-blur">
                 <div className={`pointer-events-none absolute -right-10 -top-10 h-32 w-32 rounded-full bg-gradient-to-br ${t.grad} opacity-20 blur-2xl transition group-hover:opacity-40`} aria-hidden />
-                <div className={`relative inline-flex rounded-2xl bg-gradient-to-br ${t.grad} p-3 shadow-lg`}>
+                <div className={`icon-pop relative inline-flex rounded-2xl bg-gradient-to-br ${t.grad} p-3 shadow-lg`}>
                   <t.icon className="h-6 w-6 text-white" aria-hidden />
                 </div>
                 <h3 className="relative mt-4 text-lg font-semibold">{t.title}</h3>
@@ -235,8 +312,8 @@ export default function Home() {
             { icon: Sparkles, grad: 'from-fuchsia-500 to-purple-600', title: 'Always improving', text: 'New tools, clearer thumbnails and performance improvements arrive in regular updates, announced on our WhatsApp Channel.' },
           ].map((c, i) => (
             <Reveal key={c.title} delay={i * 0.1}>
-              <article className="card-glow h-full rounded-3xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur">
-                <div className={`inline-flex rounded-2xl bg-gradient-to-br ${c.grad} p-3 shadow-lg`}>
+              <article onMouseMove={spotlight} className="card-glow spotlight border-beam group h-full rounded-3xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur">
+                <div className={`icon-pop inline-flex rounded-2xl bg-gradient-to-br ${c.grad} p-3 shadow-lg`}>
                   <c.icon className="h-6 w-6 text-white" aria-hidden />
                 </div>
                 <h3 className="mt-4 text-lg font-semibold">{c.title}</h3>
@@ -253,14 +330,14 @@ export default function Home() {
         <div className="mt-12 space-y-3">
           {faqs.map((f, i) => (
             <Reveal key={f.q} delay={i * 0.05}>
-              <details className="card-glow group rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur open:border-indigo-300/30">
+              <details onMouseMove={spotlight} className="card-glow spotlight faq-item group rounded-2xl border border-white/10 bg-white/[0.04] p-5 backdrop-blur open:border-indigo-300/30">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold [&::-webkit-details-marker]:hidden">
                   {f.q}
                   <span className="shrink-0 rounded-full border border-white/15 p-1 transition group-open:rotate-180">
                     <ChevronDown className="h-4 w-4" aria-hidden />
                   </span>
                 </summary>
-                <p className="mt-3 text-sm leading-relaxed text-white/65">{f.a}</p>
+                <p className="faq-answer mt-3 text-sm leading-relaxed text-white/65">{f.a}</p>
               </details>
             </Reveal>
           ))}
@@ -273,12 +350,12 @@ export default function Home() {
           <div className="relative overflow-hidden rounded-[2.5rem] border border-white/15 bg-gradient-to-br from-indigo-600/40 via-violet-600/25 to-fuchsia-600/30 p-10 text-center backdrop-blur sm:p-16">
             <div className="grid-bg !absolute opacity-60" aria-hidden />
             <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-[32rem] max-w-full -translate-x-1/2 rounded-full bg-fuchsia-500/35 blur-[90px]" aria-hidden />
-            <Image src="/logo.jpg" alt="UniTool app logo" width={80} height={80} className="relative mx-auto rounded-3xl shadow-2xl ring-1 ring-white/25" />
+            <Image src="/logo.jpg" alt="UniTool app logo" width={80} height={80} className="animate-floaty relative mx-auto rounded-3xl shadow-2xl ring-1 ring-white/25" />
             <h2 className="relative mt-6 text-3xl font-extrabold tracking-tight sm:text-5xl">Download UniTool <span className="text-shine">free today</span></h2>
             <p className="relative mx-auto mt-4 max-w-xl text-white/75">Join the users who replaced dozens of apps with one. UniTool 1.8.20 is available now on Google Play.</p>
             <div className="relative mt-8 flex flex-wrap justify-center gap-3.5">
               <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
-                className="btn-glow inline-flex items-center gap-2.5 rounded-2xl bg-white px-7 py-3.5 font-semibold text-black shadow-2xl transition hover:scale-[1.04]">
+                className="btn-glow btn-shine inline-flex items-center gap-2.5 rounded-2xl bg-white px-7 py-3.5 font-semibold text-black shadow-2xl transition hover:scale-[1.04]">
                 <Download className="h-5 w-5" /> Get it on Google Play
               </a>
               <a href={WHATSAPP_URL} target="_blank" rel="noopener noreferrer"
@@ -319,6 +396,7 @@ export default function Home() {
         </div>
         <p className="border-t border-white/10 px-4 py-5 text-center text-xs text-white/40">© 2026 UniTool. All rights reserved.</p>
       </footer>
+      <BackToTop />
     </main>
   );
 }
