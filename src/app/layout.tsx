@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 const baseUrl = 'https://unitool.qzz.io';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
 const title = 'UniTool: 99+ Tools in One App — Video Saver, Status Saver, Vault, PDF & AI Tools';
-const description = 'UniTool is a free Android app with 99+ tools in one place: TikTok, YouTube, Instagram, Facebook all-in-one video downloader, WhatsApp status saver, private media vault, PDF tools, image enhance and background remover, AI writer and maths solver. Download UniTool 1.8.20 free on Google Play.';
+const description = 'UniTool is a free Android app with 99+ tools in one place: TikTok, YouTube, Instagram, Facebook all-in-one video downloader, WhatsApp status saver, private media vault, PDF tools, image enhance and background remover, AI writer and maths solver. Download UniTool 1.8.21 free on Google Play.';
 
 const sameAs = [
   'https://www.instagram.com/unitoolapp/',
@@ -64,7 +64,7 @@ export default function RootLayout({
     alternateName: 'UniTool: All in One Toolbox',
     operatingSystem: 'Android',
     applicationCategory: 'UtilitiesApplication',
-    softwareVersion: '1.8.20',
+    softwareVersion: '1.8.21',
     url: baseUrl,
     downloadUrl: playUrl,
     installUrl: playUrl,
@@ -72,13 +72,14 @@ export default function RootLayout({
     image: `${baseUrl}/og-image.jpg`,
     screenshot: [
       `${baseUrl}/screenshots/01_home.webp`,
-      `${baseUrl}/screenshots/02_media.webp`,
-      `${baseUrl}/screenshots/03_image.webp`,
-      `${baseUrl}/screenshots/04_utility.webp`,
-      `${baseUrl}/screenshots/05_education.webp`,
-      `${baseUrl}/screenshots/06_entertainment.webp`,
-      `${baseUrl}/screenshots/07_status.webp`,
-    ],
+      `${baseUrl}/screenshots/02_enhance.webp`,
+      `${baseUrl}/screenshots/03_pdf.webp`,
+      `${baseUrl}/screenshots/04_image_tools.webp`,
+      `${baseUrl}/screenshots/05_status.webp`,
+      `${baseUrl}/screenshots/06_vault.webp`,
+      `${baseUrl}/screenshots/07_wallpapers.webp`,
+      `${baseUrl}/screenshots/08_games.webp`,
+                                              ],
     featureList: [
       'Video Saver — TikTok, YouTube, Instagram, Facebook all-in-one video downloader',
       'WhatsApp Status Saver',

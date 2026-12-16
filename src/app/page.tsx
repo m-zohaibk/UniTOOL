@@ -24,13 +24,14 @@ const tools = [
 ];
 
 const screenshots = [
-  { src: '/screenshots/01_home.webp', alt: 'UniTool home screen showing 99+ tools in one Android app', caption: '99+ Tools in One App' },
-  { src: '/screenshots/02_media.webp', alt: 'UniTool media tools including video saver and status saver', caption: 'Media Tools' },
-  { src: '/screenshots/03_image.webp', alt: 'UniTool image tools with enhance image and background remover', caption: 'Image Tools' },
-  { src: '/screenshots/04_utility.webp', alt: 'UniTool utility tools including PDF tools and private vault', caption: 'Utility Tools' },
-  { src: '/screenshots/05_education.webp', alt: 'UniTool education tools including AI writer and maths solver', caption: 'Education Tools' },
-  { src: '/screenshots/06_entertainment.webp', alt: 'UniTool entertainment tools with wallpapers ringtones and mini games', caption: 'Entertainment' },
-  { src: '/screenshots/07_status.webp', alt: 'UniTool WhatsApp status saver downloading status photos and videos', caption: 'Status Saver' },
+  { src: '/screenshots/01_home.webp', alt: 'UniTool 99+ tools in one app home screen with PDF tools private vault enhance images and wallpapers', caption: '99+ Tools in One App' },
+  { src: '/screenshots/02_enhance.webp', alt: 'UniTool enhance images before and after AI photo enhancer HD quality', caption: 'Enhance Images' },
+  { src: '/screenshots/03_pdf.webp', alt: 'UniTool PDF tools merge split compress convert PDF to Word', caption: 'PDF Tools' },
+  { src: '/screenshots/04_image_tools.webp', alt: 'UniTool image tools compress resize crop convert and remove background', caption: 'Image Tools' },
+  { src: '/screenshots/05_status.webp', alt: 'UniTool WhatsApp status saver download status photos and videos', caption: 'Status Saver' },
+  { src: '/screenshots/06_vault.webp', alt: 'UniTool private vault hide and lock photos and videos PIN protected', caption: 'Private Vault' },
+  { src: '/screenshots/07_wallpapers.webp', alt: 'UniTool HD wallpapers 4K AMOLED nature abstract anime cars', caption: 'HD Wallpapers' },
+  { src: '/screenshots/08_games.webp', alt: 'UniTool play games instant mini games no install play online', caption: 'Play Games' },
 ];
 
 const faqs = [
@@ -39,7 +40,7 @@ const faqs = [
   { q: 'Which platforms does the Video Saver support?', a: 'UniTool Video Saver is a TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Paste a link to save the video or extract MP3 audio.' },
   { q: 'How does the Private Media Vault work?', a: 'The vault hides your photos, videos and files behind a PIN you set. It also supports a decoy fake PIN that opens an empty vault, plus a backup recovery code.' },
   { q: 'What PDF tools are included?', a: 'You can merge, split, compress and convert PDF files on your phone, including converting PDF to Word and locking PDFs.' },
-  { q: 'What is the latest version of UniTool?', a: 'The latest version is UniTool 1.8.20, available on Google Play for Android phones.' },
+  { q: 'What is the latest version of UniTool?', a: 'The latest version is UniTool 1.8.21, available on Google Play for Android phones.' },
   { q: 'How do I get UniTool updates and news?', a: 'Join the official UniTool WhatsApp Channel or follow @unitoolapp on Instagram, YouTube, Threads and Pinterest for update announcements.' },
 ];
 
@@ -191,7 +192,7 @@ export default function Home() {
         <div className="pointer-events-none absolute left-1/2 top-24 h-72 w-[42rem] max-w-full -translate-x-1/2 rounded-full bg-indigo-600/30 blur-[110px]" aria-hidden />
         <motion.p {...fadeUp(0)} className="relative inline-flex items-center gap-2 rounded-full border border-white/15 bg-white/5 px-4 py-1.5 text-xs font-medium text-white/75 backdrop-blur">
           <span className="relative flex h-2 w-2"><span className="absolute h-full w-full animate-ping rounded-full bg-emerald-400 opacity-70" /><span className="h-2 w-2 rounded-full bg-emerald-400" /></span>
-          <Smartphone className="h-3.5 w-3.5" /> Android · Version 1.8.20 · Free on Google Play
+          <Smartphone className="h-3.5 w-3.5" /> Android · Version 1.8.21 · Free on Google Play
         </motion.p>
         <motion.h1 {...fadeUp(0.1)} className="relative mx-auto mt-7 max-w-4xl text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-7xl">
           UniTool: <span className="text-shine"><CountUp99 /> Tools</span><br />in One App
@@ -225,13 +226,13 @@ export default function Home() {
           <div className="conic-ring conic-ring-2" aria-hidden />
           <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-[36rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-fuchsia-600/25 blur-[100px]" aria-hidden />
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '-7deg', animationDelay: '0.8s' } as React.CSSProperties}>
-            <Image src="/screenshots/02_media.webp" alt="UniTool media tools including video saver and status saver" width={720} height={1280} className="w-full" />
+            <Image src="/screenshots/02_enhance.webp" alt="UniTool enhance images before and after AI photo enhancer" width={720} height={1280} className="w-full" />
           </div>
           <div className="phone-frame animate-floaty relative z-10 -mx-6 w-60 shrink-0 sm:w-72" style={{ '--tilt': '0deg' } as React.CSSProperties}>
             <Image src="/screenshots/01_home.webp" alt="UniTool home screen showing 99+ tools in one Android app" width={720} height={1280} priority className="w-full" />
           </div>
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '7deg', animationDelay: '1.6s' } as React.CSSProperties}>
-            <Image src="/screenshots/07_status.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1280} className="w-full" />
+            <Image src="/screenshots/05_status.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1280} className="w-full" />
           </div>
         </motion.div>
       </section>
@@ -286,7 +287,7 @@ export default function Home() {
       {/* SCREENSHOTS */}
       <section id="screenshots" className="scroll-mt-28 py-10">
         <div className="mx-auto max-w-6xl px-4">
-          <SectionHead eyebrow="Screenshots" title="See UniTool in action" sub="Latest screenshots from UniTool 1.8.20 on Google Play. Scroll sideways to explore." />
+          <SectionHead eyebrow="Screenshots" title="See UniTool in action" sub="Latest screenshots from UniTool 1.8.21 on Google Play. Scroll sideways to explore." />
         </div>
         <Reveal className="mt-14">
           <div className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto px-[max(1rem,calc(50vw-36rem))] pb-6">
@@ -352,7 +353,7 @@ export default function Home() {
             <div className="pointer-events-none absolute -top-24 left-1/2 h-64 w-[32rem] max-w-full -translate-x-1/2 rounded-full bg-fuchsia-500/35 blur-[90px]" aria-hidden />
             <Image src="/logo.jpg" alt="UniTool app logo" width={80} height={80} className="animate-floaty relative mx-auto rounded-3xl shadow-2xl ring-1 ring-white/25" />
             <h2 className="relative mt-6 text-3xl font-extrabold tracking-tight sm:text-5xl">Download UniTool <span className="text-shine">free today</span></h2>
-            <p className="relative mx-auto mt-4 max-w-xl text-white/75">Join the users who replaced dozens of apps with one. UniTool 1.8.20 is available now on Google Play.</p>
+            <p className="relative mx-auto mt-4 max-w-xl text-white/75">Join the users who replaced dozens of apps with one. UniTool 1.8.21 is available now on Google Play.</p>
             <div className="relative mt-8 flex flex-wrap justify-center gap-3.5">
               <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
                 className="btn-glow btn-shine inline-flex items-center gap-2.5 rounded-2xl bg-white px-7 py-3.5 font-semibold text-black shadow-2xl transition hover:scale-[1.04]">

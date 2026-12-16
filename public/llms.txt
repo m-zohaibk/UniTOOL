@@ -6,7 +6,7 @@
 - Google Play: https://play.google.com/store/apps/details?id=com.unitool.ai
 - Package: com.unitool.ai
 - Platform: Android
-- Latest version: 1.8.20
+- Latest version: 1.8.21
 - Price: Free to download, with an optional premium plan that removes ads and unlocks premium features
 - Contact: zobifast@gmail.com
 - WhatsApp Channel: https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05
@@ -52,7 +52,7 @@ TikTok, YouTube, Instagram and Facebook, as an all-in-one video downloader with 
 It hides photos, videos and files behind a user-set PIN, supports a decoy fake PIN that opens an empty vault, and offers a backup recovery code.
 
 **What is the latest version?**
-UniTool 1.8.20, available on Google Play.
+UniTool 1.8.21, available on Google Play.
 
 **How can users get updates?**
 Through the official WhatsApp Channel and the social accounts listed above.
