@@ -195,9 +195,9 @@ export default function Home() {
                 <h3 className="relative mt-4 text-lg font-semibold">{t.title}</h3>
                 <p className="relative mt-2 text-sm leading-relaxed text-white/65">{t.text}</p>
                 {t.shot && (
-                  <div className="relative mt-5 overflow-hidden rounded-2xl border border-white/10">
+                  <div className="relative mt-5 flex justify-center overflow-hidden rounded-2xl border border-white/10 bg-black/30 py-4">
                     <Image src={t.shot} alt={`${t.title} in the UniTool Android app`} width={720} height={1280}
-                      className="h-44 w-full object-cover object-top transition duration-700 group-hover:scale-105" />
+                      className="h-72 w-auto rounded-xl object-contain transition duration-700 group-hover:scale-105" />
                   </div>
                 )}
               </article>
