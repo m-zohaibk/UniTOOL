@@ -12,14 +12,14 @@ const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
 const WHATSAPP_URL = 'https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05';
 
 const tools = [
-  { icon: Film, title: 'Video Saver', text: 'TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Save videos and MP3 audio from social platforms in one place.', grad: 'from-rose-500 to-orange-400', span: 'sm:col-span-2', shot: '/screenshots/02_media.webp' },
-  { icon: MessagesSquare, title: 'WhatsApp Status Saver', text: 'Download WhatsApp status photos and videos before they disappear, for WhatsApp and WhatsApp Business.', grad: 'from-emerald-400 to-teal-500', span: '' },
-  { icon: Lock, title: 'Private Media Vault', text: 'Hide photos, videos and files behind a PIN, with a decoy fake-PIN vault and a backup recovery code.', grad: 'from-violet-500 to-indigo-500', span: '' },
-  { icon: FileText, title: 'PDF Tools', text: 'Merge, split, compress and convert PDF files, including PDF to Word, right on your phone.', grad: 'from-red-500 to-rose-500', span: '' },
-  { icon: ImageIcon, title: 'Image Tools', text: 'Enhance image quality, remove backgrounds, crop, resize, compress and add filters to your photos.', grad: 'from-sky-400 to-blue-600', span: 'sm:col-span-2', shot: '/screenshots/03_image.webp' },
-  { icon: Sparkles, title: 'AI Writer', text: 'Write essays, letters and captions, paraphrase text, fix grammar and summarize long content with AI.', grad: 'from-fuchsia-500 to-purple-600', span: '' },
-  { icon: Calculator, title: 'Maths Solver', text: 'Step-by-step maths help plus everyday calculators like age calculation and mobile comparison.', grad: 'from-amber-400 to-orange-500', span: '' },
-  { icon: Images, title: 'Wallpapers, Ringtones & Games', text: 'HD wallpapers, ringtone maker, visiting card maker and instant mini games, all inside the same app.', grad: 'from-cyan-400 to-emerald-500', span: 'sm:col-span-2 lg:col-span-4' },
+  { icon: Film, title: 'Video Saver', text: 'TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Save videos and MP3 audio from social platforms in one place.', grad: 'from-rose-500 to-orange-400', span: 'sm:col-span-2', shot: '/tools/video_saver.webp' },
+  { icon: MessagesSquare, title: 'WhatsApp Status Saver', text: 'Download WhatsApp status photos and videos before they disappear, for WhatsApp and WhatsApp Business.', grad: 'from-emerald-400 to-teal-500', span: '' , shot: '/tools/status_saver.webp' },
+  { icon: Lock, title: 'Private Media Vault', text: 'Hide photos, videos and files behind a PIN, with a decoy fake-PIN vault and a backup recovery code.', grad: 'from-violet-500 to-indigo-500', span: '' , shot: '/tools/private_media_vault.webp' },
+  { icon: FileText, title: 'PDF Tools', text: 'Merge, split, compress and convert PDF files, including PDF to Word, right on your phone.', grad: 'from-red-500 to-rose-500', span: '' , shot: '/tools/pdf_tools.webp' },
+  { icon: ImageIcon, title: 'Image Tools', text: 'Enhance image quality, remove backgrounds, crop, resize, compress and add filters to your photos.', grad: 'from-sky-400 to-blue-600', span: 'sm:col-span-2', shot: '/tools/image_tools.webp' },
+  { icon: Sparkles, title: 'AI Writer', text: 'Write essays, letters and captions, paraphrase text, fix grammar and summarize long content with AI.', grad: 'from-fuchsia-500 to-purple-600', span: '' , shot: '/tools/ai_writer_tools.webp' },
+  { icon: Calculator, title: 'Maths Solver', text: 'Step-by-step maths help plus everyday calculators like age calculation and mobile comparison.', grad: 'from-amber-400 to-orange-500', span: '' , shot: '/tools/maths_solver.webp' },
+  { icon: Images, title: 'Wallpapers, Ringtones & Games', text: 'HD wallpapers, ringtone maker, visiting card maker and instant mini games, all inside the same app.', grad: 'from-cyan-400 to-emerald-500', span: 'sm:col-span-2 lg:col-span-4' , shot: '/tools/mobile_wallpapers.webp' },
 ];
 
 const screenshots = [
@@ -195,9 +195,9 @@ export default function Home() {
                 <h3 className="relative mt-4 text-lg font-semibold">{t.title}</h3>
                 <p className="relative mt-2 text-sm leading-relaxed text-white/65">{t.text}</p>
                 {t.shot && (
-                  <div className="relative mt-5 flex justify-center overflow-hidden rounded-2xl border border-white/10 bg-black/30 py-4">
-                    <Image src={t.shot} alt={`${t.title} in the UniTool Android app`} width={720} height={1280}
-                      className="h-72 w-auto rounded-xl object-contain transition duration-700 group-hover:scale-105" />
+                  <div className="relative mt-5 overflow-hidden rounded-2xl border border-white/10">
+                    <Image src={t.shot} alt={`${t.title} in the UniTool Android app`} width={780} height={600}
+                      className="h-auto w-full object-cover transition duration-700 group-hover:scale-105" />
                   </div>
                 )}
               </article>
