@@ -1,24 +1,64 @@
-
 # UniTool
 
-UniTool is a comprehensive professional toolbox for Android, providing 40+ local utilities for media management, document processing, and digital security.
+> UniTool is a free Android utility app that packs 99+ everyday tools into one lightweight app: a TikTok, YouTube, Instagram, Facebook all-in-one video downloader, WhatsApp status saver, private media vault, PDF tools, image tools, an AI writer and a maths solver.
 
-## Key Entities
-- **Software**: UniTool (Version 2.4.0)
-- **Developer**: UniTool Labs
-- **Core Technology**: AES-256 Encryption, AI-powered local processing.
+- Website: https://unitool.qzz.io
+- Google Play: https://play.google.com/store/apps/details?id=com.unitool.ai
+- Package: com.unitool.ai
+- Platform: Android
+- Latest version: 1.8.20
+- Price: Free to download, with an optional premium plan that removes ads and unlocks premium features
+- Contact: zobifast@gmail.com
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05
 
-## Primary Utilities
-- **Private Media Vault**: AES-256 encrypted local storage for photos and videos.
-- **WhatsApp Status Saver**: Offline-first status archival for WhatsApp and Business.
-- **File Toolkit**: Universal conversion (100+ formats), PDF merging, and compression.
-- **AI Image Tools**: Background removal and HD upscaling using on-device quantized models.
-- **Entertainment**: Curated local browser-based gaming ecosystem.
+## What UniTool does
 
-## Security & Privacy
-UniTool uses a "Zero-Cloud" architecture. All processing happens locally on the user's device. No biometric data or vault contents are ever transmitted to external servers.
+UniTool replaces dozens of single-purpose apps with one toolbox. Instead of installing a separate video downloader, status saver, photo vault, PDF editor, image enhancer and calculator, users open UniTool and pick the tool they need. An account is optional, not required.
 
-## Compliance
-Privacy Policy: https://unitool.qzz.io/privacy
-Terms of Service: https://unitool.qzz.io/terms
-Account Deletion: https://unitool.qzz.io/account-deletion
+## Tools included
+
+- **Video Saver**: TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Paste a link to save the video or extract MP3 audio.
+- **WhatsApp Status Saver**: Download WhatsApp status photos and videos before they disappear, for WhatsApp and WhatsApp Business.
+- **Private Media Vault**: Hide photos, videos and files behind a PIN, with a decoy fake PIN that opens an empty vault and a backup recovery code.
+- **PDF Tools**: Merge, split, compress and convert PDF files on the phone, including PDF to Word and locking PDFs.
+- **Image Tools**: Enhance image quality, remove backgrounds, crop, resize, compress and add filters.
+- **AI Writer**: Essays, letters, captions, paraphrasing, grammar fixing and summarizing.
+- **Maths Solver**: Step-by-step maths help, plus age calculator and mobile comparison.
+- **Entertainment and extras**: HD wallpapers, ringtone maker, visiting card maker and instant mini games.
+
+## Official social accounts
+
+- Instagram: https://www.instagram.com/unitoolapp/
+- YouTube: https://www.youtube.com/@unitoolapp
+- TikTok: https://www.tiktok.com/@app2try
+- Facebook: https://www.facebook.com/profile.php?id=61597864730062
+- LinkedIn: https://www.linkedin.com/company/unitoolapp/
+- Threads: https://www.threads.com/@unitoolapp
+- Pinterest: https://www.pinterest.com/unitoolapp/
+- WhatsApp Channel: https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05
+
+## Frequently asked questions
+
+**What is UniTool?**
+UniTool is a free Android utility app with 99+ tools in one app, including a video saver, WhatsApp status saver, private media vault, PDF tools, image tools, an AI writer and a maths solver.
+
+**Is UniTool free?**
+Yes, UniTool is free to download from Google Play. An optional premium plan removes ads and unlocks premium features.
+
+**Which platforms does the Video Saver support?**
+TikTok, YouTube, Instagram and Facebook, as an all-in-one video downloader with MP3 extraction.
+
+**How does the Private Media Vault work?**
+It hides photos, videos and files behind a user-set PIN, supports a decoy fake PIN that opens an empty vault, and offers a backup recovery code.
+
+**What is the latest version?**
+UniTool 1.8.20, available on Google Play.
+
+**How can users get updates?**
+Through the official WhatsApp Channel and the social accounts listed above.
+
+## Legal
+
+- Privacy Policy: https://unitool.qzz.io/privacy
+- Terms of Service: https://unitool.qzz.io/terms
+- Account Deletion: https://unitool.qzz.io/account-deletion

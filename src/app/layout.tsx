@@ -1,46 +1,55 @@
-
 import type { Metadata } from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 
 const baseUrl = 'https://unitool.qzz.io';
-const logoUrl = 'https://i.postimg.cc/wTbXkjTg/unnamed.webp';
+const playUrl = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
+const title = 'UniTool: 99+ Tools in One App — Video Saver, Status Saver, Vault, PDF & AI Tools';
+const description = 'UniTool is a free Android app with 99+ tools in one place: TikTok, YouTube, Instagram, Facebook all-in-one video downloader, WhatsApp status saver, private media vault, PDF tools, image enhance and background remover, AI writer and maths solver. Download UniTool 1.8.20 free on Google Play.';
+
+const sameAs = [
+  'https://www.instagram.com/unitoolapp/',
+  'https://www.youtube.com/@unitoolapp',
+  'https://www.tiktok.com/@app2try',
+  'https://www.facebook.com/profile.php?id=61597864730062',
+  'https://www.linkedin.com/company/unitoolapp/',
+  'https://www.threads.com/@unitoolapp',
+  'https://www.pinterest.com/unitoolapp/',
+  'https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05',
+];
 
 export const metadata: Metadata = {
-  title: 'UniTool: All-in-One Utility App',
-  description: 'The easiest toolbox for your phone. Fast, safe, and simple media and file tools for everyone.',
-  keywords: 'UniTool, utility app, media vault, status saver, PDF tools, file conversion, simple tools',
-  alternates: {
-    canonical: baseUrl,
-  },
-  icons: {
-    icon: logoUrl,
-  },
+  metadataBase: new URL(baseUrl),
+  title,
+  description,
+  keywords: [
+    'UniTool', 'all in one tools app', 'video saver', 'video downloader',
+    'TikTok video downloader', 'YouTube video downloader', 'Instagram video downloader',
+    'Facebook video downloader', 'WhatsApp status saver', 'status downloader',
+    'private media vault', 'hide photos and videos', 'PDF tools', 'merge PDF',
+    'split PDF', 'compress PDF', 'PDF to Word', 'image enhancer', 'background remover',
+    'AI writer', 'maths solver', 'HD wallpapers', 'ringtone maker', 'utility app',
+    'toolbox app', 'Android tools app',
+  ],
+  alternates: { canonical: baseUrl },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
+  icons: { icon: '/logo.jpg', apple: '/logo.jpg' },
   openGraph: {
-    title: 'UniTool: All-in-One Utility App',
-    description: 'The easiest toolbox for your phone. Fast and simple tools for everyone.',
+    title,
+    description,
     url: baseUrl,
     siteName: 'UniTool',
-    images: [
-      {
-        url: logoUrl,
-        width: 512,
-        height: 512,
-        alt: 'UniTool App Logo',
-      },
-    ],
+    images: [{ url: '/og-image.jpg', width: 1408, height: 1520, alt: 'UniTool — 99+ Tools in One App' }],
     locale: 'en_US',
     type: 'website',
   },
   twitter: {
-    card: 'summary',
-    title: 'UniTool: All-in-One Utility App',
-    description: 'The easiest toolbox for your phone. Fast and simple tools.',
-    images: [logoUrl],
+    card: 'summary_large_image',
+    title,
+    description,
+    images: ['/og-image.jpg'],
   },
-  verification: {
-    google: 'googleb17692b171432178',
-  }
+  verification: { google: 'googleb17692b171432178' },
 };
 
 export default function RootLayout({
@@ -49,22 +58,59 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   const softwareSchema = {
-    "@context": "https://schema.org",
-    "@type": "SoftwareApplication",
-    "name": "UniTool",
-    "operatingSystem": "Android",
-    "applicationCategory": "UtilitiesApplication",
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "ratingCount": "10500"
-    },
-    "offers": {
-      "@type": "Offer",
-      "price": "0",
-      "priceCurrency": "USD"
-    },
-    "description": "Simple and fast utility tools for everyone."
+    '@context': 'https://schema.org',
+    '@type': 'SoftwareApplication',
+    name: 'UniTool',
+    alternateName: 'UniTool: All in One Toolbox',
+    operatingSystem: 'Android',
+    applicationCategory: 'UtilitiesApplication',
+    softwareVersion: '1.8.20',
+    url: baseUrl,
+    downloadUrl: playUrl,
+    installUrl: playUrl,
+    description,
+    image: `${baseUrl}/og-image.jpg`,
+    screenshot: [
+      `${baseUrl}/screenshots/01_home.webp`,
+      `${baseUrl}/screenshots/02_media.webp`,
+      `${baseUrl}/screenshots/03_image.webp`,
+      `${baseUrl}/screenshots/04_utility.webp`,
+      `${baseUrl}/screenshots/05_education.webp`,
+      `${baseUrl}/screenshots/06_entertainment.webp`,
+      `${baseUrl}/screenshots/07_status.webp`,
+    ],
+    featureList: [
+      'Video Saver — TikTok, YouTube, Instagram, Facebook all-in-one video downloader',
+      'WhatsApp Status Saver',
+      'Private Media Vault with PIN and decoy fake PIN',
+      'PDF Tools — merge, split, compress, convert',
+      'Image Tools — enhance image, background remover',
+      'AI Writer',
+      'Maths Solver',
+      'HD Wallpapers, Ringtone Maker and Mini Games',
+    ],
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
+    author: { '@type': 'Organization', name: 'UniTool', url: baseUrl, email: 'zobifast@gmail.com', sameAs },
+    sameAs,
+  };
+
+  const websiteSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    name: 'UniTool',
+    url: baseUrl,
+    description,
+    publisher: { '@type': 'Organization', name: 'UniTool', url: baseUrl, logo: `${baseUrl}/logo.jpg`, sameAs },
+  };
+
+  const organizationSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    name: 'UniTool',
+    url: baseUrl,
+    logo: `${baseUrl}/logo.jpg`,
+    email: 'zobifast@gmail.com',
+    sameAs,
   };
 
   return (
@@ -73,10 +119,9 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }}
-        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />
       </head>
       <body className="font-body antialiased min-h-screen bg-background text-foreground">
         {children}
