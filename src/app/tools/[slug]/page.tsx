@@ -308,6 +308,14 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         </nav>
         <h1 className="mt-6 text-4xl font-extrabold leading-tight tracking-tight sm:text-6xl">{page.h1}</h1>
         <p className="mt-5 text-lg leading-relaxed text-white/70">{page.desc}</p>
+        <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-emerald-300/30 bg-emerald-400/10 px-4 py-1.5 text-sm font-medium text-emerald-200">Android app · Published on Google Play · Free to download</p>
+        <div className="mt-6">
+          <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
+            className="btn-glow inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 px-8 py-4 text-lg font-bold text-white shadow-2xl shadow-indigo-600/40 transition hover:scale-[1.04]">
+            Download on Google Play — Free
+          </a>
+          <p className="mt-3 text-sm text-white/55">Is page se seedha Google Play par ja kar UniTool Android app install karen: <a href={PLAY_URL} target="_blank" rel="noopener noreferrer" className="text-indigo-300 underline-offset-4 hover:underline">play.google.com/store/apps/details?id=com.unitool.ai</a></p>
+        </div>
         <div className="mt-9 overflow-hidden rounded-3xl border border-white/10">
           <Image src={page.img} alt={page.alt} width={780} height={600} className="h-auto w-full" priority />
         </div>
@@ -316,7 +324,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         ))}
         <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
           className="btn-glow mt-10 inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 px-7 py-3.5 font-semibold text-white shadow-2xl shadow-indigo-600/40 transition hover:scale-[1.04]">
-          Download UniTool Free on Google Play
+          Download UniTool Free on Google Play — Android App
         </a>
         <h2 className="mt-16 text-3xl font-bold tracking-tight">Frequently asked questions</h2>
         <div className="mt-8 space-y-3">
