@@ -87,6 +87,182 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
       { q: 'What is the decoy fake PIN in UniTool?', a: 'It is a second PIN that opens an empty decoy vault, keeping your real private files hidden.' },
     ],
   },
+  'all-in-one-downloader': {
+    title: "All-in-One Downloader App for TikTok, Instagram & Facebook | UniTool",
+    h1: "All-in-One Downloader App",
+    desc: "Download TikTok, Instagram and Facebook videos and MP3 audio from one link with UniTool all-in-one downloader, free inside the 99+ tools Android app.",
+    img: '/tools/video_saver.webp',
+    alt: "UniTool all in one downloader app TikTok Instagram Facebook video MP3 download",
+    body: [
+      "Download TikTok, Instagram and Facebook videos and MP3 audio from one link with UniTool all-in-one downloader, free inside the 99+ tools Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool all-in-one downloader app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'social-downloader': {
+    title: "Social Downloader App \u2014 Save Social Media Videos Free | UniTool",
+    h1: "Social Downloader App",
+    desc: "UniTool social downloader saves TikTok, Instagram and Facebook videos in HD and extracts MP3, free inside the 99+ tools all-in-one toolbox app.",
+    img: '/tools/video_saver.webp',
+    alt: "UniTool social downloader app save TikTok Instagram Facebook videos",
+    body: [
+      "UniTool social downloader saves TikTok, Instagram and Facebook videos in HD and extracts MP3, free inside the 99+ tools all-in-one toolbox app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool social downloader app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'image-enhancer': {
+    title: "Image Enhancer App \u2014 Enhance Photo Quality to HD with AI | UniTool",
+    h1: "Image Enhancer App",
+    desc: "Enhance blurry photos to HD quality with UniTool AI image enhancer, plus background remover and image tools, free in the 99+ tools Android app.",
+    img: '/tools/image_tools.webp',
+    alt: "UniTool image enhancer app AI enhance photo quality HD",
+    body: [
+      "Enhance blurry photos to HD quality with UniTool AI image enhancer, plus background remover and image tools, free in the 99+ tools Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool image enhancer app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'pdf-merger': {
+    title: "PDF Merger App \u2014 Merge PDF Files Free on Android | UniTool",
+    h1: "PDF Merger App",
+    desc: "Merge PDF files free on your Android phone with UniTool PDF merger, plus split, compress and PDF to Word, inside the 99+ tools all-in-one app.",
+    img: '/tools/pdf_tools.webp',
+    alt: "UniTool PDF merger app merge PDF files free Android",
+    body: [
+      "Merge PDF files free on your Android phone with UniTool PDF merger, plus split, compress and PDF to Word, inside the 99+ tools all-in-one app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool pdf merger app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'background-remover': {
+    title: "Background Remover App \u2014 Remove Photo Background Free | UniTool",
+    h1: "Background Remover App",
+    desc: "Remove photo backgrounds in seconds with UniTool background remover, plus image enhancer and editor, free inside the 99+ tools all-in-one Android app.",
+    img: '/tools/image_tools.webp',
+    alt: "UniTool background remover app remove photo background free",
+    body: [
+      "Remove photo backgrounds in seconds with UniTool background remover, plus image enhancer and editor, free inside the 99+ tools all-in-one Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool background remover app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'ringtone-maker': {
+    title: "Ringtone Maker App \u2014 Make Custom Ringtones Free | UniTool",
+    h1: "Ringtone Maker App",
+    desc: "Make custom ringtones from your audio files with UniTool ringtone maker, free inside the 99+ tools all-in-one toolbox app for Android.",
+    img: '/tools/mobile_wallpapers.webp',
+    alt: "UniTool ringtone maker app make custom ringtone free Android",
+    body: [
+      "Make custom ringtones from your audio files with UniTool ringtone maker, free inside the 99+ tools all-in-one toolbox app for Android.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool ringtone maker app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'wallpaper-app': {
+    title: "HD Wallpaper App \u2014 4K Wallpapers Free for Android | UniTool",
+    h1: "HD Wallpaper App",
+    desc: "Download HD and 4K wallpapers for your Android phone with UniTool wallpaper app, free inside the 99+ tools all-in-one toolbox.",
+    img: '/tools/mobile_wallpapers.webp',
+    alt: "UniTool HD wallpaper app 4K wallpapers free Android",
+    body: [
+      "Download HD and 4K wallpapers for your Android phone with UniTool wallpaper app, free inside the 99+ tools all-in-one toolbox.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool hd wallpaper app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'maths-solver': {
+    title: "Maths Solver App \u2014 Solve Maths Step by Step | UniTool",
+    h1: "Maths Solver App",
+    desc: "Solve maths questions step by step with UniTool maths solver, plus age calculator and mobile comparison, free inside the 99+ tools Android app.",
+    img: '/tools/maths_solver.webp',
+    alt: "UniTool maths solver app solve maths step by step",
+    body: [
+      "Solve maths questions step by step with UniTool maths solver, plus age calculator and mobile comparison, free inside the 99+ tools Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool maths solver app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'ai-writer': {
+    title: "AI Writer App \u2014 Write Essays, Letters & Captions with AI | UniTool",
+    h1: "AI Writer App",
+    desc: "Write essays, letters and captions, paraphrase and fix grammar with UniTool AI writer, free inside the 99+ tools all-in-one Android app.",
+    img: '/tools/ai_writer_tools.webp',
+    alt: "UniTool AI writer app write essay letter caption paraphrase",
+    body: [
+      "Write essays, letters and captions, paraphrase and fix grammar with UniTool AI writer, free inside the 99+ tools all-in-one Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool ai writer app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'age-calculator': {
+    title: "Age Calculator App \u2014 Calculate Exact Age Free | UniTool",
+    h1: "Age Calculator App",
+    desc: "Calculate your exact age in years, months and days with UniTool age calculator, free inside the 99+ tools all-in-one Android app.",
+    img: '/tools/maths_solver.webp',
+    alt: "UniTool age calculator app calculate exact age",
+    body: [
+      "Calculate your exact age in years, months and days with UniTool age calculator, free inside the 99+ tools all-in-one Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool age calculator app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
+  'visiting-card-maker': {
+    title: "Visiting Card Maker App \u2014 Create Business Cards Free | UniTool",
+    h1: "Visiting Card Maker App",
+    desc: "Create professional visiting cards and business cards on your phone with UniTool, free inside the 99+ tools all-in-one Android app.",
+    img: '/tools/image_tools.webp',
+    alt: "UniTool visiting card maker app business card maker free",
+    body: [
+      "Create professional visiting cards and business cards on your phone with UniTool, free inside the 99+ tools all-in-one Android app.",
+      'This tool is part of UniTool, a free all-in-one toolbox app for Android with 99+ tools including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. One app replaces dozens of single-purpose apps.',
+      'Download UniTool free on Google Play and open this tool from the home screen. An account is optional, not required.',
+    ],
+    faqs: [
+      { q: "Is the UniTool visiting card maker app free?", a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+      { q: 'What else does UniTool include?', a: 'UniTool includes 99+ tools in one app: video downloader, status saver, private vault, PDF tools, image enhancer, background remover, AI writer, maths solver, wallpapers and ringtone maker.' },
+    ],
+  },
 };
 
 export function generateStaticParams() {

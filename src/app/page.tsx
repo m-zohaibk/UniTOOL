@@ -337,6 +337,15 @@ export default function Home() {
           <a href="/tools/pdf-tools" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">PDF Tools App</a>
           <a href="/tools/enhance-images" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Enhance Images</a>
           <a href="/tools/private-vault" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Private Vault App</a>
+          <a href="/tools/all-in-one-downloader" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">All-in-One Downloader</a>
+          <a href="/tools/social-downloader" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Social Downloader</a>
+          <a href="/tools/image-enhancer" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Image Enhancer</a>
+          <a href="/tools/pdf-merger" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">PDF Merger</a>
+          <a href="/tools/background-remover" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Background Remover</a>
+          <a href="/tools/ringtone-maker" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Ringtone Maker</a>
+          <a href="/tools/wallpaper-app" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">HD Wallpaper App</a>
+          <a href="/tools/maths-solver" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Maths Solver</a>
+          <a href="/tools/ai-writer" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">AI Writer</a>
         </nav>
         <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-white/60">Updated 18 December 2026 by the UniTool team. UniTool is a free all-in-one toolbox app for Android with 99+ tools, available on Google Play.</p>
       </section>
