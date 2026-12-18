@@ -4,8 +4,15 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://unitool.qzz.io";
   const lastModified = new Date("2026-12-18");
   const tools = ["video-downloader", "all-in-one-downloader", "social-downloader", "status-saver", "pdf-tools", "pdf-merger", "enhance-images", "image-enhancer", "background-remover", "private-vault", "ringtone-maker", "wallpaper-app", "maths-solver", "ai-writer", "age-calculator", "visiting-card-maker"];
+  const guides = ["best-all-in-one-app", "app-of-the-year-2027", "best-android-apps-2027", "top-all-in-one-apps", "best-toolbox-app"];
   return [
     { url: baseUrl, lastModified, changeFrequency: "weekly", priority: 1.0 },
+    ...guides.map((slug) => ({
+      url: `${baseUrl}/${slug}`,
+      lastModified,
+      changeFrequency: "weekly" as const,
+      priority: 0.95,
+    })),
     ...tools.map((slug) => ({
       url: `${baseUrl}/tools/${slug}`,
       lastModified,
