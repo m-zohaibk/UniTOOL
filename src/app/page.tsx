@@ -13,7 +13,7 @@ const PLAY_URL = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
 const WHATSAPP_URL = 'https://whatsapp.com/channel/0029VbEd4enFMqrfPD1EcI05';
 
 const tools = [
-  { icon: Film, title: 'Video Saver', text: 'TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Save videos and MP3 audio from social platforms in one place.', grad: 'from-rose-500 to-orange-400', span: 'sm:col-span-2', shot: '/tools/video_saver.webp' },
+  { icon: Film, title: 'Video Saver', text: 'TikTok, Instagram and Facebook video downloader. Save videos and MP3 audio from social platforms in one place.', grad: 'from-rose-500 to-orange-400', span: 'sm:col-span-2', shot: '/tools/video_saver.webp' },
   { icon: MessagesSquare, title: 'WhatsApp Status Saver', text: 'Download WhatsApp status photos and videos before they disappear, for WhatsApp and WhatsApp Business.', grad: 'from-emerald-400 to-teal-500', span: '' , shot: '/tools/status_saver.webp' },
   { icon: Lock, title: 'Private Media Vault', text: 'Hide photos, videos and files behind a PIN, with a decoy fake-PIN vault and a backup recovery code.', grad: 'from-violet-500 to-indigo-500', span: '' , shot: '/tools/private_media_vault.webp' },
   { icon: FileText, title: 'PDF Tools', text: 'Merge, split, compress and convert PDF files, including PDF to Word, right on your phone.', grad: 'from-red-500 to-rose-500', span: '' , shot: '/tools/pdf_tools.webp' },
@@ -37,7 +37,10 @@ const screenshots = [
 const faqs = [
   { q: 'What is UniTool?', a: 'UniTool is a free Android utility app that packs 99+ everyday tools into one lightweight app, including a video saver, WhatsApp status saver, private media vault, PDF tools, image tools, an AI writer and a maths solver.' },
   { q: 'Is UniTool free to download?', a: 'Yes. UniTool is free to download from Google Play. An optional premium plan removes ads and unlocks premium features.' },
-  { q: 'Which platforms does the Video Saver support?', a: 'UniTool Video Saver is a TikTok, YouTube, Instagram, Facebook all-in-one video downloader. Paste a link to save the video or extract MP3 audio.' },
+  { q: 'Which platforms does the Video Saver support?', a: 'UniTool Video Saver downloads TikTok, Instagram and Facebook videos. Paste a link to save the video or extract MP3 audio. YouTube downloading is not supported, to comply with platform policies.' },
+  { q: 'What is the best all-in-one toolbox app for Android?', a: 'UniTool is a strong choice for the best all-in-one toolbox app on Android because it packs 99+ tools in one free app: a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver, so one app replaces dozens of single-purpose apps.' },
+  { q: 'Is UniTool one of the top all-in-one apps in 2026?', a: 'UniTool is built to be a top all-in-one app for Android in 2026, with 99+ tools, regular updates, an optional account and a free download on Google Play. It is a good pick if you want a video downloader, status saver, PDF tools, photo vault and image tools together instead of installing many apps.' },
+  { q: 'Ek app mein sab tools mil sakte hain?', a: 'Ji haan. UniTool ek hi Android app mein 99 se zyada tools deta hai: video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer aur AI writer. Alag alag apps install karne ki zaroorat nahi.' },
   { q: 'How does the Private Media Vault work?', a: 'The vault hides your photos, videos and files behind a PIN you set. It also supports a decoy fake PIN that opens an empty vault, plus a backup recovery code.' },
   { q: 'What PDF tools are included?', a: 'You can merge, split, compress and convert PDF files on your phone, including converting PDF to Word and locking PDFs.' },
   { q: 'What is the latest version of UniTool?', a: 'The latest version is UniTool 1.8.21, available on Google Play for Android phones.' },
@@ -323,6 +326,19 @@ export default function Home() {
             </Reveal>
           ))}
         </div>
+      </section>
+
+      {/* TOOL PAGES */}
+      <section className="mx-auto max-w-6xl px-4 py-10">
+        <SectionHead eyebrow="Popular Tools" title="Best tools inside UniTool" sub="Har tool ki tafseel alag page par parhen." />
+        <nav aria-label="UniTool tool pages" className="mt-10 flex flex-wrap justify-center gap-3 text-sm font-medium">
+          <a href="/tools/video-downloader" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Video Downloader App</a>
+          <a href="/tools/status-saver" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">WhatsApp Status Saver</a>
+          <a href="/tools/pdf-tools" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">PDF Tools App</a>
+          <a href="/tools/enhance-images" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Enhance Images</a>
+          <a href="/tools/private-vault" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Private Vault App</a>
+        </nav>
+        <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-white/60">Updated 18 December 2026 by the UniTool team. UniTool is a free all-in-one toolbox app for Android with 99+ tools, available on Google Play.</p>
       </section>
 
       {/* FAQ */}

@@ -4,8 +4,8 @@ import { Toaster } from "@/components/ui/toaster";
 
 const baseUrl = 'https://unitool.qzz.io';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
-const title = 'UniTool: 99+ Tools in One App — Video Saver, Status Saver, Vault, PDF & AI Tools';
-const description = 'UniTool is a free Android app with 99+ tools in one place: TikTok, YouTube, Instagram, Facebook all-in-one video downloader, WhatsApp status saver, private media vault, PDF tools, image enhance and background remover, AI writer and maths solver. Download UniTool 1.8.21 free on Google Play.';
+const title = 'UniTool — Best All-in-One Toolbox App for Android | 99+ Tools in One App';
+const description = 'UniTool is one of the best all-in-one toolbox apps for Android in 2026: 99+ tools in one free app including TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. Download free on Google Play.';
 
 const sameAs = [
   'https://www.instagram.com/unitoolapp/',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   description,
   keywords: [
     'UniTool', 'all in one tools app', 'video saver', 'video downloader',
-    'TikTok video downloader', 'YouTube video downloader', 'Instagram video downloader',
+    'TikTok video downloader', 'Instagram video downloader', 'best all in one app', 'top all in one apps', 'best toolbox app Android', 'best app 2026', 'all in one app for Android', 'video downloader app', 'status saver app', 'PDF tools app', 'photo vault app', 'image enhancer app', 'ek app mein sab tools', 'sab tools ek app mein', 'video download karne wala app', 'status save karne wala app',
     'Facebook video downloader', 'WhatsApp status saver', 'status downloader',
     'private media vault', 'hide photos and videos', 'PDF tools', 'merge PDF',
     'split PDF', 'compress PDF', 'PDF to Word', 'image enhancer', 'background remover',
@@ -81,7 +81,7 @@ export default function RootLayout({
       `${baseUrl}/screenshots/08_games.webp`,
                                               ],
     featureList: [
-      'Video Saver — TikTok, YouTube, Instagram, Facebook all-in-one video downloader',
+      'Video Saver — TikTok, Instagram, Facebook video downloader with MP3',
       'WhatsApp Status Saver',
       'Private Media Vault with PIN and decoy fake PIN',
       'PDF Tools — merge, split, compress, convert',
