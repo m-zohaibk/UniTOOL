@@ -24,14 +24,14 @@ const tools = [
 ];
 
 const screenshots = [
-  { src: '/screenshots/01_home.webp', alt: 'UniTool 99+ tools in one app home screen with PDF tools private vault enhance images and wallpapers', caption: '99+ Tools in One App' },
-  { src: '/screenshots/02_enhance.webp', alt: 'UniTool enhance images before and after AI photo enhancer HD quality', caption: 'Enhance Images' },
-  { src: '/screenshots/03_pdf.webp', alt: 'UniTool PDF tools merge split compress convert PDF to Word', caption: 'PDF Tools' },
-  { src: '/screenshots/04_image_tools.webp', alt: 'UniTool image tools compress resize crop convert and remove background', caption: 'Image Tools' },
-  { src: '/screenshots/05_status.webp', alt: 'UniTool WhatsApp status saver download status photos and videos', caption: 'Status Saver' },
-  { src: '/screenshots/06_vault.webp', alt: 'UniTool private vault hide and lock photos and videos PIN protected', caption: 'Private Vault' },
-  { src: '/screenshots/07_wallpapers.webp', alt: 'UniTool HD wallpapers 4K AMOLED nature abstract anime cars', caption: 'HD Wallpapers' },
-  { src: '/screenshots/08_games.webp', alt: 'UniTool play games instant mini games no install play online', caption: 'Play Games' },
+  { src: '/screenshots/01_home.webp', alt: 'UniTool best all in one toolbox app home screen 99 plus tools Android', caption: '99+ Tools in One App' },
+  { src: '/screenshots/02_enhance.webp', alt: 'UniTool enhance images AI photo enhancer before after HD quality', caption: 'Enhance Images' },
+  { src: '/screenshots/03_video.webp', alt: 'UniTool video social downloader TikTok Instagram Facebook download videos MP3', caption: 'Video Social Downloader' },
+  { src: '/screenshots/04_pdf.webp', alt: 'UniTool PDF tools merge split compress convert PDF to Word Android', caption: 'PDF Tools' },
+  { src: '/screenshots/05_image_tools.webp', alt: 'UniTool image tools background remover compress resize crop convert', caption: 'Image Tools' },
+  { src: '/screenshots/06_status.webp', alt: 'UniTool WhatsApp status saver download status photos videos HD', caption: 'Status Saver' },
+  { src: '/screenshots/07_vault.webp', alt: 'UniTool private vault hide lock photos videos PIN protected', caption: 'Private Vault' },
+  { src: '/screenshots/08_games.webp', alt: 'UniTool play games instant mini games free Android app', caption: 'Play Games' },
 ];
 
 const faqs = [
@@ -235,7 +235,7 @@ export default function Home() {
             <Image src="/screenshots/01_home.webp" alt="UniTool home screen showing 99+ tools in one Android app" width={720} height={1280} priority className="w-full" />
           </div>
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '7deg', animationDelay: '1.6s' } as React.CSSProperties}>
-            <Image src="/screenshots/05_status.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1280} className="w-full" />
+            <Image src="/screenshots/06_status.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1280} className="w-full" />
           </div>
         </motion.div>
       </section>

@@ -73,11 +73,11 @@ export default function RootLayout({
     screenshot: [
       `${baseUrl}/screenshots/01_home.webp`,
       `${baseUrl}/screenshots/02_enhance.webp`,
-      `${baseUrl}/screenshots/03_pdf.webp`,
-      `${baseUrl}/screenshots/04_image_tools.webp`,
-      `${baseUrl}/screenshots/05_status.webp`,
-      `${baseUrl}/screenshots/06_vault.webp`,
-      `${baseUrl}/screenshots/07_wallpapers.webp`,
+      `${baseUrl}/screenshots/03_video.webp`,
+      `${baseUrl}/screenshots/04_pdf.webp`,
+      `${baseUrl}/screenshots/05_image_tools.webp`,
+      `${baseUrl}/screenshots/06_status.webp`,
+      `${baseUrl}/screenshots/07_vault.webp`,
       `${baseUrl}/screenshots/08_games.webp`,
                                               ],
     featureList: [
