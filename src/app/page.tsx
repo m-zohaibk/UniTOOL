@@ -24,6 +24,8 @@ const tools = [
 ];
 
 const screenshots = [
+  { src: '/screenshots/premium_home.webp', alt: 'UniTool premium ivory navy gold home screen Cormorant Garamond categories 99 plus tools', caption: 'Premium Home' },
+  { src: '/screenshots/premium_media.webp', alt: 'UniTool premium media tools category banner navy gold status saver video saver', caption: 'Media Tools' },
   { src: '/screenshots/01_home.webp', alt: 'UniTool best all in one toolbox app home screen 99 plus tools Android', caption: '99+ Tools in One App' },
   { src: '/screenshots/02_enhance.webp', alt: 'UniTool enhance images AI photo enhancer before after HD quality', caption: 'Enhance Images' },
   { src: '/screenshots/03_video.webp', alt: 'UniTool video social downloader TikTok Instagram Facebook download videos MP3', caption: 'Video Social Downloader' },
@@ -44,6 +46,8 @@ const faqs = [
   { q: 'How does the Private Media Vault work?', a: 'The vault hides your photos, videos and files behind a PIN you set. It also supports a decoy fake PIN that opens an empty vault, plus a backup recovery code.' },
   { q: 'What PDF tools are included?', a: 'You can merge, split, compress and convert PDF files on your phone, including converting PDF to Word and locking PDFs.' },
   { q: 'What is the latest version of UniTool?', a: 'The latest version is UniTool 1.8.21, available on Google Play for Android phones.' },
+  { q: 'How does share to download work in UniTool?', a: 'On any platform tap Share, choose Download video with UniTool, and the link opens in the Video Downloader automatically, pasted and searched for you. You only pick MP4 or MP3 from the list.' },
+  { q: 'Can I share photos into the Private Vault?', a: 'Yes. Share any photo, video or file from your gallery, choose Add to Private Vault, unlock with your PIN, and it is saved inside the vault.' },
   { q: 'How do I get UniTool updates and news?', a: 'Join the official UniTool WhatsApp Channel or follow @unitoolapp on Instagram, YouTube, Threads and Pinterest for update announcements.' },
 ];
 
@@ -290,7 +294,7 @@ export default function Home() {
       {/* SCREENSHOTS */}
       <section id="screenshots" className="scroll-mt-28 py-10">
         <div className="mx-auto max-w-6xl px-4">
-          <SectionHead eyebrow="Screenshots" title="See UniTool in action" sub="Latest screenshots from UniTool 1.8.21 on Google Play. Scroll sideways to explore." />
+          <SectionHead eyebrow="Screenshots" title="See UniTool in action" sub="Latest premium design screenshots, ivory navy and gold with Cormorant Garamond. Scroll sideways to explore." />
         </div>
         <Reveal className="mt-14">
           <div className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto px-[max(1rem,calc(50vw-36rem))] pb-6">
@@ -328,6 +332,26 @@ export default function Home() {
         </div>
       </section>
 
+      {/* WHAT'S NEW */}
+      <section className="mx-auto max-w-6xl px-4 py-10">
+        <SectionHead eyebrow="What's New" title="Share it. UniTool does the rest."
+          sub="The newest UniTool experience: a premium ivory, navy and gold design in Cormorant Garamond, with share shortcuts that skip the copy paste." />
+        <div className="mt-12 grid gap-4 md:grid-cols-3">
+          {[
+            { title: 'Share to Download', text: 'Watching a video on TikTok, Instagram or Facebook? Tap Share, choose Download video, and UniTool opens the downloader with your link already pasted and searched. You just pick MP4 or MP3.' },
+            { title: 'Share to Private Vault', text: 'Share any photo, video or file from your gallery and choose Add to Private Vault. Unlock with your PIN and it is hidden inside the vault, out of your gallery.' },
+            { title: 'Premium New Design', text: 'Ivory, navy and champagne gold with elegant Cormorant Garamond type, orbiting tool icons, jewel category cards and a floating navigation bar, in light and dark themes.' },
+          ].map((c, i) => (
+            <Reveal key={c.title} delay={i * 0.1}>
+              <article onMouseMove={spotlight} className="card-glow spotlight group h-full rounded-3xl border border-white/10 bg-white/[0.04] p-7 backdrop-blur">
+                <h3 className="text-xl font-semibold">{c.title}</h3>
+                <p className="mt-2 text-sm leading-relaxed text-white/65">{c.text}</p>
+              </article>
+            </Reveal>
+          ))}
+        </div>
+      </section>
+
       {/* TOOL PAGES */}
       <section className="mx-auto max-w-6xl px-4 py-10">
         <SectionHead eyebrow="Popular Tools" title="Best tools inside UniTool" sub="Har tool ki tafseel alag page par parhen." />
@@ -346,8 +370,15 @@ export default function Home() {
           <a href="/tools/wallpaper-app" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">HD Wallpaper App</a>
           <a href="/tools/maths-solver" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Maths Solver</a>
           <a href="/tools/ai-writer" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">AI Writer</a>
+          <a href="/tools/age-calculator" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Age Calculator</a>
+          <a href="/tools/visiting-card-maker" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Visiting Card Maker</a>
+          <a href="/best-all-in-one-app" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best All-in-One App</a>
+          <a href="/top-all-in-one-apps" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Top All-in-One Apps</a>
+          <a href="/best-toolbox-app" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Toolbox App</a>
+          <a href="/best-android-apps-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Android Apps 2027</a>
+          <a href="/app-of-the-year-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">App of the Year 2027</a>
         </nav>
-        <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-white/60">Updated 18 December 2026 by the UniTool team. UniTool is a free all-in-one toolbox app for Android with 99+ tools, available on Google Play.</p>
+        <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-white/60">Updated 30 December 2026 by the UniTool team. UniTool is a free all-in-one toolbox app for Android with 99+ tools, available on Google Play.</p>
       </section>
 
       {/* FAQ */}

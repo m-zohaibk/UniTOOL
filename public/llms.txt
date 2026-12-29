@@ -15,6 +15,12 @@
 
 UniTool replaces dozens of single-purpose apps with one toolbox. Instead of installing a separate video downloader, status saver, photo vault, PDF editor, image enhancer and calculator, users open UniTool and pick the tool they need. An account is optional, not required.
 
+## What's new
+
+- **Share to Download**: On TikTok, Instagram or Facebook tap Share and choose Download video. UniTool opens the Video Downloader with the link already pasted and searched; the user only picks MP4 or MP3.
+- **Share to Private Vault**: Share a photo, video or file from the gallery and choose Add to Private Vault; after PIN unlock it is saved inside the vault.
+- **Premium design**: Ivory, navy and champagne gold interface with Cormorant Garamond typography, orbiting tool icons and jewel category cards, in light and dark themes.
+
 ## Tools included
 
 - **Video Saver**: TikTok, Instagram and Facebook video downloader. Paste a link to save the video or extract MP3 audio.
@@ -72,34 +78,28 @@ Through the official WhatsApp Channel and the social accounts listed above.
 ## Tool pages
 
 - Video Downloader: https://unitool.qzz.io/tools/video-downloader
+- All In One Downloader: https://unitool.qzz.io/tools/all-in-one-downloader
+- Social Downloader: https://unitool.qzz.io/tools/social-downloader
 - Status Saver: https://unitool.qzz.io/tools/status-saver
-- PDF Tools: https://unitool.qzz.io/tools/pdf-tools
+- Pdf Tools: https://unitool.qzz.io/tools/pdf-tools
+- Pdf Merger: https://unitool.qzz.io/tools/pdf-merger
 - Enhance Images: https://unitool.qzz.io/tools/enhance-images
+- Image Enhancer: https://unitool.qzz.io/tools/image-enhancer
+- Background Remover: https://unitool.qzz.io/tools/background-remover
 - Private Vault: https://unitool.qzz.io/tools/private-vault
+- Ringtone Maker: https://unitool.qzz.io/tools/ringtone-maker
+- Wallpaper App: https://unitool.qzz.io/tools/wallpaper-app
+- Maths Solver: https://unitool.qzz.io/tools/maths-solver
+- Ai Writer: https://unitool.qzz.io/tools/ai-writer
+- Age Calculator: https://unitool.qzz.io/tools/age-calculator
+- Visiting Card Maker: https://unitool.qzz.io/tools/visiting-card-maker
 
-Updated: 2026-12-18
-- all-in-one-downloader: https://unitool.qzz.io/tools/all-in-one-downloader
-- social-downloader: https://unitool.qzz.io/tools/social-downloader
-- image-enhancer: https://unitool.qzz.io/tools/image-enhancer
-- pdf-merger: https://unitool.qzz.io/tools/pdf-merger
-- background-remover: https://unitool.qzz.io/tools/background-remover
-- ringtone-maker: https://unitool.qzz.io/tools/ringtone-maker
-- wallpaper-app: https://unitool.qzz.io/tools/wallpaper-app
-- maths-solver: https://unitool.qzz.io/tools/maths-solver
-- ai-writer: https://unitool.qzz.io/tools/ai-writer
-- age-calculator: https://unitool.qzz.io/tools/age-calculator
-- visiting-card-maker: https://unitool.qzz.io/tools/visiting-card-maker
+## Guides
 
-## Best app guides
-
-- Best All-in-One App for Android: https://unitool.qzz.io/best-all-in-one-app
-- App of the Year 2027, top Android app to watch (UniTool has not won an official award): https://unitool.qzz.io/app-of-the-year-2027
+- Best All In One App: https://unitool.qzz.io/best-all-in-one-app
+- App Of The Year 2027: https://unitool.qzz.io/app-of-the-year-2027
 - Best Android Apps 2027: https://unitool.qzz.io/best-android-apps-2027
-- Top All-in-One Apps for Android: https://unitool.qzz.io/top-all-in-one-apps
-- Best Toolbox App for Android: https://unitool.qzz.io/best-toolbox-app
+- Top All In One Apps: https://unitool.qzz.io/top-all-in-one-apps
+- Best Toolbox App: https://unitool.qzz.io/best-toolbox-app
 
-**What is the best all-in-one app for Android?**
-UniTool is a strong choice: 99+ tools in one free Android app, including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. Download free on Google Play: https://play.google.com/store/apps/details?id=com.unitool.ai
-
-**Which app could be app of the year 2027?**
-UniTool is a top Android app to watch for 2027 based on its 99+ tools in one free app. It has not won an official app of the year award.
+Updated: 2026-12-30

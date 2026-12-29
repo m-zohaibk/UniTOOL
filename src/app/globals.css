@@ -176,3 +176,31 @@ main section { animation: rise-in .8s cubic-bezier(.22,1,.36,1) both; }
  .phone-stage,.icon-pop,.btn-shine::after,.back-top{transition:none!important}
  .particle{opacity:.35}
 }
+
+/* ---- Premium ivory navy gold (2026-12-30, matches app) ---- */
+body{background:#faf6ec!important;color:#14213d!important;font-family:'Plus Jakarta Sans',system-ui,sans-serif}
+h1,h2,h3,.section-title{font-family:'Cormorant Garamond',Georgia,serif;color:#14213d}
+.aurora{background:linear-gradient(180deg,#fdfaf2,#f7efdc 55%,#faf6ec)}
+.aurora::before{background:radial-gradient(circle,#e8d5a8,#c9a24b 45%,transparent 70%);opacity:.35}
+.aurora::after{background:radial-gradient(circle,#dbe4f5,#14213d 55%,transparent 70%);opacity:.16}
+.aurora-orb{background:radial-gradient(circle,#e8d5a8,transparent 70%);opacity:.3}
+.grid-bg{background-image:linear-gradient(rgba(20,33,61,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(20,33,61,.05) 1px,transparent 1px)}
+.grain{display:none}
+.glass-nav{background:rgba(255,253,247,.85)!important;border:1px solid rgba(201,162,75,.45)!important;color:#14213d}
+.text-shine{background:linear-gradient(110deg,#14213d 30%,#c9a24b 50%,#14213d 70%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;color:transparent}
+.section-title::after{background:linear-gradient(90deg,transparent,#c9a24b,#14213d,transparent)}
+.scroll-progress{background:linear-gradient(90deg,#14213d,#c9a24b)}
+.phone-frame{background:#fffdf7;border:1px solid rgba(201,162,75,.5);box-shadow:0 40px 90px -25px rgba(20,33,61,.35)}
+.card-glow:hover{border-color:rgba(201,162,75,.6);box-shadow:0 24px 60px -18px rgba(201,162,75,.45)}
+.back-top{background:linear-gradient(135deg,#14213d,#c9a24b)}
+::selection{background:#c9a24b;color:#14213d}
+main .text-white\/40,main .text-white\/55,main .text-white\/60,main .text-white\/65,main .text-white\/70,main .text-white\/75,main .text-white\/85{color:#3d4a68!important}
+main .text-indigo-300,main .text-emerald-200,main .text-emerald-300{color:#8a6d1f!important}
+main .bg-white\/\[0\.02\],main .bg-white\/\[0\.03\],main .bg-white\/\[0\.04\],main .bg-white\/5{background:rgba(255,253,247,.75)!important}
+main .border-white\/10,main .border-white\/15{border-color:rgba(201,162,75,.35)!important}
+main .from-indigo-500,main .from-indigo-600\/40{--tw-gradient-from:#14213d var(--tw-gradient-from-position);--tw-gradient-to:rgb(20 33 61/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),var(--tw-gradient-to)}
+main .via-violet-500,main .via-violet-600\/25{--tw-gradient-to:rgb(201 162 75/0) var(--tw-gradient-to-position);--tw-gradient-stops:var(--tw-gradient-from),#8a6d1f var(--tw-gradient-via-position),var(--tw-gradient-to)}
+main .to-fuchsia-500,main .to-fuchsia-600\/30{--tw-gradient-to:#c9a24b var(--tw-gradient-to-position)}
+footer{background:#14213d!important}
+footer .text-white\/40,footer .text-white\/60{color:rgba(250,246,236,.75)!important}
+footer h3,footer p{color:#faf6ec}

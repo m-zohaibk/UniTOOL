@@ -341,7 +341,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           ))}
           <a href="/" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">All 99+ Tools</a>
         </nav>
-        <p className="mt-10 text-xs text-white/40">Updated 18 December 2026 by the UniTool team.</p>
+        <p className="mt-10 text-xs text-white/40">Updated 30 December 2026 by the UniTool team.</p>
       </section>
     </main>
   );

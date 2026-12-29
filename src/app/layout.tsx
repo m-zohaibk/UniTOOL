@@ -5,7 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 const baseUrl = 'https://unitool.qzz.io';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
 const title = 'UniTool — Best All-in-One Toolbox App for Android | 99+ Tools in One App';
-const description = 'UniTool is one of the best all-in-one toolbox apps for Android in 2026: 99+ tools in one free app including TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. Download free on Google Play.';
+const description = 'UniTool is one of the best all-in-one toolbox apps for Android in 2026: 99+ tools in one free app including TikTok, Instagram and Facebook video downloader with share to download, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. Download free on Google Play.';
 
 const sameAs = [
   'https://www.instagram.com/unitoolapp/',
@@ -71,6 +71,7 @@ export default function RootLayout({
     description,
     image: `${baseUrl}/og-image.jpg`,
     screenshot: [
+      `${baseUrl}/screenshots/premium_home.webp`,
       `${baseUrl}/screenshots/01_home.webp`,
       `${baseUrl}/screenshots/02_enhance.webp`,
       `${baseUrl}/screenshots/03_video.webp`,
@@ -89,6 +90,9 @@ export default function RootLayout({
       'AI Writer',
       'Maths Solver',
       'HD Wallpapers, Ringtone Maker and Mini Games',
+      'Share to download: share a link to UniTool and downloading starts automatically',
+      'Share photos and files straight into the Private Vault',
+      'Premium ivory, navy and gold design with Cormorant Garamond typography',
     ],
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD', availability: 'https://schema.org/InStock' },
     author: { '@type': 'Organization', name: 'UniTool', url: baseUrl, email: 'zobifast@gmail.com', sameAs },
@@ -115,11 +119,11 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="dark" suppressHydrationWarning>
+    <html lang="en" suppressHydrationWarning>
       <head>
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600;1,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }} />
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} />

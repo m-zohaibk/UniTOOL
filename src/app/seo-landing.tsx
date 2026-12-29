@@ -16,6 +16,7 @@ const TOOL_LINKS: [string, string][] = [
 ];
 
 const SHOTS: [string, string, string][] = [
+  ['/screenshots/premium_home.webp', 'UniTool premium ivory navy gold home screen Cormorant Garamond 99 plus tools', 'Premium Home'],
   ['/screenshots/01_home.webp', 'UniTool best all in one app home screen 99 plus tools Android', '99+ Tools in One App'],
   ['/screenshots/02_enhance.webp', 'UniTool enhance images AI photo enhancer HD quality', 'Enhance Images'],
   ['/screenshots/03_video.webp', 'UniTool video social downloader TikTok Instagram Facebook MP3', 'Video Social Downloader'],
@@ -230,7 +231,7 @@ export default function SeoLanding({ slug }: { slug: string }) {
             <a key={s} href={`/${s}`} className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">{p.h1}</a>
           ))}
         </nav>
-        <p className="mt-10 text-xs text-white/40">Updated 18 December 2026 by the UniTool team. UniTool has not won an official app of the year award; these pages present its features honestly so you can compare and decide.</p>
+        <p className="mt-10 text-xs text-white/40">Updated 30 December 2026 by the UniTool team. UniTool has not won an official app of the year award; these pages present its features honestly so you can compare and decide.</p>
       </section>
     </main>
   );
