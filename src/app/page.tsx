@@ -26,14 +26,25 @@ const tools = [
 const screenshots = [
   { src: '/screenshots/premium_home.webp', alt: 'UniTool premium ivory navy gold home screen Cormorant Garamond categories 99 plus tools', caption: 'Premium Home' },
   { src: '/screenshots/premium_media.webp', alt: 'UniTool premium media tools category banner navy gold status saver video saver', caption: 'Media Tools' },
-  { src: '/screenshots/01_home.webp', alt: 'UniTool best all in one toolbox app home screen 99 plus tools Android', caption: '99+ Tools in One App' },
-  { src: '/screenshots/02_enhance.webp', alt: 'UniTool enhance images AI photo enhancer before after HD quality', caption: 'Enhance Images' },
+  { src: '/screenshots/cat_home_light.webp', alt: 'UniTool best all in one toolbox app home screen 99 plus tools Android', caption: '99+ Tools in One App' },
+  { src: '/screenshots/cat_media.webp', alt: 'UniTool enhance images AI photo enhancer before after HD quality', caption: 'Enhance Images' },
   { src: '/screenshots/03_video.webp', alt: 'UniTool video social downloader TikTok Instagram Facebook download videos MP3', caption: 'Video Social Downloader' },
   { src: '/screenshots/04_pdf.webp', alt: 'UniTool PDF tools merge split compress convert PDF to Word Android', caption: 'PDF Tools' },
   { src: '/screenshots/05_image_tools.webp', alt: 'UniTool image tools background remover compress resize crop convert', caption: 'Image Tools' },
-  { src: '/screenshots/06_status.webp', alt: 'UniTool WhatsApp status saver download status photos videos HD', caption: 'Status Saver' },
+  { src: '/screenshots/cat_image.webp', alt: 'UniTool WhatsApp status saver download status photos videos HD', caption: 'Status Saver' },
   { src: '/screenshots/07_vault.webp', alt: 'UniTool private vault hide lock photos videos PIN protected', caption: 'Private Vault' },
   { src: '/screenshots/08_games.webp', alt: 'UniTool play games instant mini games free Android app', caption: 'Play Games' },
+];
+
+const categories = [
+  { name: 'Home', count: '99+ tools', color: '#14213d', src: '/screenshots/cat_home_light.webp', alt: 'UniTool premium home screen ivory navy gold categories orbiting tool icons', text: 'Every tool in one premium home, light and dark themes with orbiting tool icons.', tools: ['Categories', 'Continue Session', 'Pro'] },
+  { name: 'Media Tools', count: '3 tools', color: '#1d4ed8', src: '/screenshots/cat_media.webp', alt: 'UniTool media tools category status saver video saver TikTok Instagram Facebook video tools', text: 'Status Saver, Video Saver for TikTok, Instagram and Facebook, plus Video Tools.', tools: ['Status Saver', 'Video Saver', 'Video Tools'] },
+  { name: 'Image & Design', count: '4 tools', color: '#7c3aed', src: '/screenshots/cat_image.webp', alt: 'UniTool image and design category enhance images wallpapers image tools visiting card maker', text: 'Enhance Images, HD Wallpapers, Image Tools and Visiting Card Maker.', tools: ['Enhance Images', 'Wallpapers', 'Image Tools', 'Visiting Card'] },
+  { name: 'Utility Tools', count: '2 tools', color: '#b45309', src: '/screenshots/cat_utility.webp', alt: 'UniTool utility tools category age calculation mobile comparison', text: 'Everyday helpers, instant answers: Age Calculation and Mobile Comparison.', tools: ['Age Calculation', 'Mobile Comparison'] },
+  { name: 'Education', count: '2 tools', color: '#047857', src: '/screenshots/cat_education.webp', alt: 'UniTool education category AI writer tools maths solver', text: 'Learn faster, solve smarter with AI Writer Tools and Maths Solver.', tools: ['AI Writer', 'Maths Solver'] },
+  { name: 'Entertainment', count: '2 tools', color: '#be123c', src: '/screenshots/cat_entertainment.webp', alt: 'UniTool entertainment category ringtone maker play games', text: 'Ringtones, games and fun, made in seconds inside the same app.', tools: ['Ringtone Maker', 'Play Games'] },
+  { name: 'File Tools', count: '2 tools', color: '#0369a1', src: '/screenshots/cat_file.webp', alt: 'UniTool file tools category PDF tools private media vault', text: 'PDFs and your private vault, locked behind your own PIN.', tools: ['PDF Tools', 'Private Vault'] },
+  { name: 'Dark Theme', count: 'Premium', color: '#0b1220', src: '/screenshots/cat_home_dark.webp', alt: 'UniTool dark theme home screen navy gold premium categories', text: 'The same premium home in deep navy and gold for night use.', tools: ['Dark Mode', 'Gold Accents', 'Cormorant'] },
 ];
 
 const faqs = [
@@ -233,13 +244,13 @@ export default function Home() {
           <div className="conic-ring conic-ring-2" aria-hidden />
           <div className="pointer-events-none absolute left-1/2 top-1/2 h-80 w-[36rem] max-w-full -translate-x-1/2 -translate-y-1/2 rounded-full bg-fuchsia-600/25 blur-[100px]" aria-hidden />
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '-7deg', animationDelay: '0.8s' } as React.CSSProperties}>
-            <Image src="/screenshots/02_enhance.webp" alt="UniTool enhance images before and after AI photo enhancer" width={720} height={1280} className="w-full" />
+            <Image src="/screenshots/cat_media.webp" alt="UniTool enhance images before and after AI photo enhancer" width={720} height={1275} className="w-full" />
           </div>
           <div className="phone-frame animate-floaty relative z-10 -mx-6 w-60 shrink-0 sm:w-72" style={{ '--tilt': '0deg' } as React.CSSProperties}>
-            <Image src="/screenshots/01_home.webp" alt="UniTool home screen showing 99+ tools in one Android app" width={720} height={1280} priority className="w-full" />
+            <Image src="/screenshots/cat_home_light.webp" alt="UniTool home screen showing 99+ tools in one Android app" width={720} height={1275} priority className="w-full" />
           </div>
           <div className="phone-frame animate-floaty relative z-0 hidden w-52 shrink-0 sm:block lg:w-60" style={{ '--tilt': '7deg', animationDelay: '1.6s' } as React.CSSProperties}>
-            <Image src="/screenshots/06_status.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1280} className="w-full" />
+            <Image src="/screenshots/cat_image.webp" alt="UniTool WhatsApp status saver downloading status photos and videos" width={720} height={1275} className="w-full" />
           </div>
         </motion.div>
       </section>
@@ -291,23 +302,40 @@ export default function Home() {
         </div>
       </section>
 
-      {/* SCREENSHOTS */}
+      {/* CATEGORIES SHOWCASE */}
       <section id="screenshots" className="scroll-mt-28 py-10">
         <div className="mx-auto max-w-6xl px-4">
-          <SectionHead eyebrow="Screenshots" title="See UniTool in action" sub="Latest premium design screenshots, ivory navy and gold with Cormorant Garamond. Scroll sideways to explore." />
-        </div>
-        <Reveal className="mt-14">
-          <div className="no-scrollbar flex snap-x snap-mandatory gap-6 overflow-x-auto px-[max(1rem,calc(50vw-36rem))] pb-6">
-            {screenshots.map((s, i) => (
-              <figure key={s.src} className="group w-56 shrink-0 snap-center sm:w-64" style={{ transform: `rotate(${i % 2 ? 1.2 : -1.2}deg)` }}>
-                <div className="phone-frame transition duration-500 group-hover:-translate-y-3 group-hover:rotate-0">
-                  <Image src={s.src} alt={s.alt} width={720} height={1280} className="w-full" />
-                </div>
-                <figcaption className="mt-4 text-center text-sm font-medium text-white/70">{s.caption}</figcaption>
-              </figure>
+          <SectionHead eyebrow="Categories" title="One app. Every category." sub="Real UniTool screens, category by category. Tap Share on any platform, choose UniTool, and downloading starts automatically." />
+          <div className="workflow" aria-label="Share to download workflow">
+            {['Tap Share', 'Choose UniTool', 'Download starts', 'Pick MP4 or MP3', 'Saved'].map((step, i) => (
+              <div key={step} className="workflow-step" style={{ animationDelay: `${i * 0.55}s` }}>
+                <span className="workflow-dot">{i + 1}</span><span>{step}</span>
+                {i < 4 && <span className="workflow-line" aria-hidden />}
+              </div>
             ))}
           </div>
-        </Reveal>
+          <div className="cat-grid">
+            {categories.map((c, i) => (
+              <Reveal key={c.name} delay={(i % 4) * 0.08}>
+                <article className="cat-card group" style={{ '--cat': c.color, animationDelay: `${(i % 4) * 0.9}s` } as React.CSSProperties}>
+                  <div className="cat-glow" aria-hidden />
+                  <div className="cat-phone phone-frame">
+                    <Image src={c.src} alt={c.alt} width={720} height={1275} className="w-full" />
+                    <span className="cat-shine" aria-hidden />
+                  </div>
+                  <div className="relative mt-5 text-center">
+                    <p className="cat-count">{c.count}</p>
+                    <h3 className="mt-1 text-2xl font-bold">{c.name}</h3>
+                    <p className="mx-auto mt-2 max-w-xs text-sm leading-relaxed text-white/65">{c.text}</p>
+                    <ul className="mt-3 flex flex-wrap justify-center gap-1.5">
+                      {c.tools.map((t) => <li key={t} className="cat-chip">{t}</li>)}
+                    </ul>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </div>
       </section>
 
       {/* WHY */}
