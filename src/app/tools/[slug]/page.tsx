@@ -10,7 +10,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: 'Best Video Downloader App for TikTok, Instagram & Facebook | UniTool',
     h1: 'Video Downloader App — TikTok, Instagram & Facebook',
     desc: 'Download TikTok, Instagram and Facebook videos in HD and extract MP3 audio with UniTool, the free all-in-one toolbox app with 99+ tools for Android.',
-    img: '/tools/video_saver.webp',
+    img: '/screenshots/cat_media.webp',
     alt: 'UniTool video downloader app for TikTok Instagram and Facebook videos HD download MP3',
     body: [
       'UniTool Video Saver is a free video downloader app for Android. Paste a TikTok, Instagram or Facebook link and save the video in HD quality, or extract MP3 audio from the same link.',
@@ -27,7 +27,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: 'WhatsApp Status Saver App — Save Status Photos & Videos in HD | UniTool',
     h1: 'WhatsApp Status Saver App',
     desc: 'Save WhatsApp status photos and videos in HD before they disappear with UniTool Status Saver, free inside the 99+ tools all-in-one Android app.',
-    img: '/tools/status_saver.webp',
+    img: '/screenshots/cat_media.webp',
     alt: 'UniTool WhatsApp status saver app download status photos and videos HD',
     body: [
       'UniTool Status Saver saves WhatsApp status photos and videos in HD quality before they disappear after 24 hours. It works for WhatsApp and WhatsApp Business.',
@@ -43,7 +43,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: 'Best PDF Tools App for Android — Merge, Split, Compress, PDF to Word | UniTool',
     h1: 'PDF Tools App for Android',
     desc: 'Merge, split, compress and convert PDF files on your phone, including PDF to Word, with UniTool free PDF tools inside the 99+ tools all-in-one app.',
-    img: '/tools/pdf_tools.webp',
+    img: '/screenshots/cat_file.webp',
     alt: 'UniTool PDF tools app merge split compress convert PDF to Word Android',
     body: [
       'UniTool PDF Tools handle everyday PDF jobs on your phone: merge PDF files, split pages, compress large PDFs, convert PDF to Word, and lock PDFs with a password.',
@@ -59,7 +59,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: 'Enhance Images App — AI Photo Enhancer & Background Remover | UniTool',
     h1: 'Enhance Images — AI Photo Enhancer App',
     desc: 'Enhance blurry photos to HD, remove backgrounds, crop, resize and compress images with UniTool, free inside the 99+ tools all-in-one Android app.',
-    img: '/tools/image_tools.webp',
+    img: '/screenshots/cat_image.webp',
     alt: 'UniTool enhance images AI photo enhancer background remover HD quality Android',
     body: [
       'UniTool Enhance Images makes blurry and low quality photos clearer and sharper, so old pictures and screenshots look HD again.',
@@ -75,7 +75,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: 'Private Vault App — Hide Photos & Videos with PIN | UniTool',
     h1: 'Private Vault App — Hide Photos and Videos',
     desc: 'Hide photos, videos and files behind a PIN with a decoy fake PIN and backup recovery code in UniTool Private Vault, free in the 99+ tools app.',
-    img: '/tools/private_media_vault.webp',
+    img: '/screenshots/cat_file.webp',
     alt: 'UniTool private vault app hide lock photos videos PIN decoy fake PIN',
     body: [
       'UniTool Private Media Vault hides your photos, videos and files behind a PIN only you know, so private media stays out of your gallery.',
@@ -91,7 +91,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "All-in-One Downloader App for TikTok, Instagram & Facebook | UniTool",
     h1: "All-in-One Downloader App",
     desc: "Download TikTok, Instagram and Facebook videos and MP3 audio from one link with UniTool all-in-one downloader, free inside the 99+ tools Android app.",
-    img: '/tools/video_saver.webp',
+    img: '/screenshots/cat_media.webp',
     alt: "UniTool all in one downloader app TikTok Instagram Facebook video MP3 download",
     body: [
       "Download TikTok, Instagram and Facebook videos and MP3 audio from one link with UniTool all-in-one downloader, free inside the 99+ tools Android app.",
@@ -107,7 +107,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Social Downloader App \u2014 Save Social Media Videos Free | UniTool",
     h1: "Social Downloader App",
     desc: "UniTool social downloader saves TikTok, Instagram and Facebook videos in HD and extracts MP3, free inside the 99+ tools all-in-one toolbox app.",
-    img: '/tools/video_saver.webp',
+    img: '/screenshots/cat_media.webp',
     alt: "UniTool social downloader app save TikTok Instagram Facebook videos",
     body: [
       "UniTool social downloader saves TikTok, Instagram and Facebook videos in HD and extracts MP3, free inside the 99+ tools all-in-one toolbox app.",
@@ -123,7 +123,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Image Enhancer App \u2014 Enhance Photo Quality to HD with AI | UniTool",
     h1: "Image Enhancer App",
     desc: "Enhance blurry photos to HD quality with UniTool AI image enhancer, plus background remover and image tools, free in the 99+ tools Android app.",
-    img: '/tools/image_tools.webp',
+    img: '/screenshots/cat_image.webp',
     alt: "UniTool image enhancer app AI enhance photo quality HD",
     body: [
       "Enhance blurry photos to HD quality with UniTool AI image enhancer, plus background remover and image tools, free in the 99+ tools Android app.",
@@ -139,7 +139,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "PDF Merger App \u2014 Merge PDF Files Free on Android | UniTool",
     h1: "PDF Merger App",
     desc: "Merge PDF files free on your Android phone with UniTool PDF merger, plus split, compress and PDF to Word, inside the 99+ tools all-in-one app.",
-    img: '/tools/pdf_tools.webp',
+    img: '/screenshots/cat_file.webp',
     alt: "UniTool PDF merger app merge PDF files free Android",
     body: [
       "Merge PDF files free on your Android phone with UniTool PDF merger, plus split, compress and PDF to Word, inside the 99+ tools all-in-one app.",
@@ -155,7 +155,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Background Remover App \u2014 Remove Photo Background Free | UniTool",
     h1: "Background Remover App",
     desc: "Remove photo backgrounds in seconds with UniTool background remover, plus image enhancer and editor, free inside the 99+ tools all-in-one Android app.",
-    img: '/tools/image_tools.webp',
+    img: '/screenshots/cat_image.webp',
     alt: "UniTool background remover app remove photo background free",
     body: [
       "Remove photo backgrounds in seconds with UniTool background remover, plus image enhancer and editor, free inside the 99+ tools all-in-one Android app.",
@@ -171,7 +171,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Ringtone Maker App \u2014 Make Custom Ringtones Free | UniTool",
     h1: "Ringtone Maker App",
     desc: "Make custom ringtones from your audio files with UniTool ringtone maker, free inside the 99+ tools all-in-one toolbox app for Android.",
-    img: '/tools/mobile_wallpapers.webp',
+    img: '/screenshots/cat_image.webp',
     alt: "UniTool ringtone maker app make custom ringtone free Android",
     body: [
       "Make custom ringtones from your audio files with UniTool ringtone maker, free inside the 99+ tools all-in-one toolbox app for Android.",
@@ -187,7 +187,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "HD Wallpaper App \u2014 4K Wallpapers Free for Android | UniTool",
     h1: "HD Wallpaper App",
     desc: "Download HD and 4K wallpapers for your Android phone with UniTool wallpaper app, free inside the 99+ tools all-in-one toolbox.",
-    img: '/tools/mobile_wallpapers.webp',
+    img: '/screenshots/cat_image.webp',
     alt: "UniTool HD wallpaper app 4K wallpapers free Android",
     body: [
       "Download HD and 4K wallpapers for your Android phone with UniTool wallpaper app, free inside the 99+ tools all-in-one toolbox.",
@@ -203,7 +203,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Maths Solver App \u2014 Solve Maths Step by Step | UniTool",
     h1: "Maths Solver App",
     desc: "Solve maths questions step by step with UniTool maths solver, plus age calculator and mobile comparison, free inside the 99+ tools Android app.",
-    img: '/tools/maths_solver.webp',
+    img: '/screenshots/cat_education.webp',
     alt: "UniTool maths solver app solve maths step by step",
     body: [
       "Solve maths questions step by step with UniTool maths solver, plus age calculator and mobile comparison, free inside the 99+ tools Android app.",
@@ -219,7 +219,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "AI Writer App \u2014 Write Essays, Letters & Captions with AI | UniTool",
     h1: "AI Writer App",
     desc: "Write essays, letters and captions, paraphrase and fix grammar with UniTool AI writer, free inside the 99+ tools all-in-one Android app.",
-    img: '/tools/ai_writer_tools.webp',
+    img: '/screenshots/cat_education.webp',
     alt: "UniTool AI writer app write essay letter caption paraphrase",
     body: [
       "Write essays, letters and captions, paraphrase and fix grammar with UniTool AI writer, free inside the 99+ tools all-in-one Android app.",
@@ -235,7 +235,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Age Calculator App \u2014 Calculate Exact Age Free | UniTool",
     h1: "Age Calculator App",
     desc: "Calculate your exact age in years, months and days with UniTool age calculator, free inside the 99+ tools all-in-one Android app.",
-    img: '/tools/maths_solver.webp',
+    img: '/screenshots/cat_education.webp',
     alt: "UniTool age calculator app calculate exact age",
     body: [
       "Calculate your exact age in years, months and days with UniTool age calculator, free inside the 99+ tools all-in-one Android app.",
@@ -251,7 +251,7 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
     title: "Visiting Card Maker App \u2014 Create Business Cards Free | UniTool",
     h1: "Visiting Card Maker App",
     desc: "Create professional visiting cards and business cards on your phone with UniTool, free inside the 99+ tools all-in-one Android app.",
-    img: '/tools/image_tools.webp',
+    img: '/screenshots/cat_image.webp',
     alt: "UniTool visiting card maker app business card maker free",
     body: [
       "Create professional visiting cards and business cards on your phone with UniTool, free inside the 99+ tools all-in-one Android app.",
@@ -316,8 +316,8 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           </a>
           <p className="mt-3 text-sm text-white/55">Is page se seedha Google Play par ja kar UniTool Android app install karen: <a href={PLAY_URL} target="_blank" rel="noopener noreferrer" className="text-indigo-300 underline-offset-4 hover:underline">play.google.com/store/apps/details?id=com.unitool.ai</a></p>
         </div>
-        <div className="mt-9 overflow-hidden rounded-3xl border border-white/10">
-          <Image src={page.img} alt={page.alt} width={780} height={600} className="h-auto w-full" priority />
+        <div className="phone-frame mx-auto mt-9 w-full max-w-xs overflow-hidden">
+          <Image src={page.img} alt={page.alt} width={720} height={1275} className="h-auto w-full" priority />
         </div>
         {page.body.map((para) => (
           <p key={para.slice(0, 24)} className="mt-6 leading-relaxed text-white/75">{para}</p>
