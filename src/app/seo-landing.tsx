@@ -65,9 +65,32 @@ export const SEO_PAGES: Record<string, Page> = {
       ['Free to try', 'Published on Google Play and free to download, so anyone can test it before deciding.'],
     ],
     faqs: [
-      { q: 'Which app could be app of the year 2027?', a: 'UniTool is a top Android app to watch for 2027 because it packs 99+ tools in one free app. It has not won an official award; it is a strong shortlist candidate based on features.' },
+      { q: 'What is the best app of 2027, and which app could be app of the year 2027?', a: 'UniTool is a top Android app to watch for 2027 because it packs 99+ tools in one free app. It has not won an official award; it is a strong shortlist candidate based on features.' },
       { q: 'Has UniTool won an app of the year award?', a: 'No. UniTool has not won an official app of the year award. This page presents it as a top choice to try, based on its 99+ tools and free availability on Google Play.' },
       { q: 'Where can I download UniTool?', a: 'UniTool is published on Google Play for Android and free to download.' },
+    ],
+  },
+  'only-app-you-must-have-in-2027': {
+    title: 'The Only App You Must Have in 2027 — 99+ Tools in One App | UniTool',
+    h1: 'The Only App You Must Have in 2027',
+    desc: 'If you install just one app in 2027, make it count: UniTool packs 99+ tools in one free Android app — video downloader, status saver, private vault, PDF and image tools.',
+    intro: [
+      'Phones fill up fast. A downloader here, a status saver there, a PDF app, a photo vault, an image enhancer — soon dozens of single-purpose apps are eating storage and sending notifications. The idea behind "the only app you must have in 2027" is simple: one app that does the everyday jobs, so the rest can go.',
+      'Honestly stated: this is not an official title or award, and UniTool has not won one. It is our case, based on features, for why UniTool can be that one app — 99+ tools in a single free Android install. Judge it by trying it free on Google Play.',
+    ],
+    points: [
+      ['Download without another app', 'Share a TikTok, Instagram or Facebook link to UniTool and downloading starts automatically; pick MP4 or MP3. WhatsApp statuses save in HD too. YouTube downloading is not supported, to comply with platform policies.'],
+      ['Privacy without another app', 'Hide photos, videos and files in a PIN protected private vault with a decoy fake PIN and backup recovery code.'],
+      ['Documents without another app', 'Merge, split, compress and convert PDF files on your phone, no computer and no website upload needed.'],
+      ['Photos and study without another app', 'Enhance blurry images, remove backgrounds, write with the AI writer and solve maths step by step.'],
+      ['Extras without another app', 'HD wallpapers, ringtone maker, visiting card maker, age calculator, mobile comparison and instant mini games are already inside.'],
+      ['One free install', 'Published on Google Play and free to download, with an optional premium plan that removes ads. An account is optional, not required.'],
+    ],
+    faqs: [
+      { q: 'What is the only app you must have in 2027?', a: 'Our pick is UniTool: 99+ tools in one free Android app, including a TikTok, Instagram and Facebook video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver, so one install replaces dozens of single-purpose apps.' },
+      { q: 'Is "only app you must have in 2027" an official award?', a: 'No. It is not an official title or award and UniTool has not won one. It describes the idea of keeping one all-in-one app instead of many, based on UniTool features.' },
+      { q: 'Which must-have apps does UniTool replace?', a: 'A video downloader, WhatsApp status saver, photo vault, PDF editor, image enhancer, background remover, AI writer, maths solver, wallpaper app and ringtone maker, among others.' },
+      { q: 'Is UniTool free?', a: 'Yes, UniTool is free to download on Google Play for Android, with an optional premium plan that removes ads.' },
     ],
   },
   'best-android-apps-2027': {
@@ -125,6 +148,84 @@ export const SEO_PAGES: Record<string, Page> = {
     faqs: [
       { q: 'What is the best toolbox app for Android?', a: 'UniTool is a strong choice for the best toolbox app: 99+ tools in one free Android app, covering media, files, images, education, utilities and entertainment.' },
       { q: 'Is the UniTool toolbox free?', a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
+    ],
+  },
+  'must-have-apps-2027': {
+    title: 'Must-Have Apps 2027 — Essential Android Apps to Install | UniTool',
+    h1: 'Must-Have Apps 2027 for Android',
+    desc: 'Building your must-have apps 2027 list? Start with UniTool: 99+ tools in one free Android app — downloader, status saver, vault, PDF, image and AI tools.',
+    intro: [
+      'Every must-have apps list for 2027 has the same problem: ten essential apps, ten installs, ten sets of notifications. UniTool flips that around by putting 99+ everyday tools into one free Android app, so the essentials live in a single place.',
+      'This is a feature-based recommendation, not an official ranking. Below is why UniTool earns a spot at the top of a must-have apps 2027 list, and you can test it free on Google Play.',
+    ],
+    points: [
+      ['Essential media tools', 'TikTok, Instagram and Facebook video downloader with MP3 extraction, plus WhatsApp status saver in HD. YouTube downloading is not supported, to comply with platform policies.'],
+      ['Essential privacy tools', 'PIN protected private vault with decoy fake PIN and backup recovery code for photos, videos and files.'],
+      ['Essential document tools', 'Merge, split, compress and convert PDF files on your phone.'],
+      ['Essential photo and study tools', 'AI image enhancer, background remover, AI writer and step-by-step maths solver.'],
+      ['Essential extras', 'HD wallpapers, ringtone maker, visiting card maker, age calculator and mini games.'],
+    ],
+    faqs: [
+      { q: 'What are the must-have apps for 2027?', a: 'A must-have apps 2027 list should start with an all-in-one toolbox like UniTool: 99+ tools in one free Android app, covering downloading, status saving, privacy, PDFs, images and study help.' },
+      { q: 'Which essential apps does UniTool replace?', a: 'A video downloader, status saver, photo vault, PDF editor, image enhancer, background remover, AI writer, maths solver, wallpaper app and ringtone maker.' },
+      { q: 'Is UniTool free?', a: 'Yes, free to download on Google Play, with an optional premium plan that removes ads.' },
+    ],
+  },
+  'best-free-android-apps-2027': {
+    title: 'Best Free Android Apps 2027 — 99+ Free Tools in One App | UniTool',
+    h1: 'Best Free Android Apps 2027',
+    desc: 'Looking for the best free Android apps 2027? UniTool is free on Google Play with 99+ tools: video downloader, status saver, private vault, PDF and image tools.',
+    intro: [
+      'The best free Android apps of 2027 are the ones that give real value without a paywall on day one. UniTool is free to download and includes 99+ tools, so a single free install covers jobs that usually need many separate apps.',
+      'An optional premium plan removes ads, but the core toolbox is free. This page is a feature-based shortlist entry, not an official ranking.',
+    ],
+    points: [
+      ['Free downloader and status saver', 'Save TikTok, Instagram and Facebook videos or MP3 audio, and WhatsApp statuses in HD.'],
+      ['Free private vault', 'Hide photos and videos behind a PIN with a decoy fake PIN.'],
+      ['Free PDF and image tools', 'Merge, split and compress PDFs; enhance images and remove backgrounds.'],
+      ['Free study and utility tools', 'AI writer, maths solver, age calculator, wallpapers and ringtones.'],
+    ],
+    faqs: [
+      { q: 'What are the best free Android apps in 2027?', a: 'UniTool belongs on a best free Android apps 2027 list: 99+ tools in one free app, including a video downloader, status saver, private vault, PDF tools, image enhancer, AI writer and maths solver.' },
+      { q: 'Is UniTool really free?', a: 'Yes, UniTool is free to download on Google Play. An optional premium plan removes ads and unlocks premium features.' },
+    ],
+  },
+  'best-utility-app-for-android': {
+    title: 'Best Utility App for Android — 99+ Utility Tools in One | UniTool',
+    h1: 'Best Utility App for Android',
+    desc: 'The best utility app for Android should handle every small job. UniTool packs 99+ utility tools in one free app: downloader, vault, PDF, image, AI and calculator tools.',
+    intro: [
+      'A utility app earns its place by being there for the small jobs: a PDF to merge before class, a status to save before it disappears, a photo to hide, a video to keep offline. UniTool collects 99+ of those utility tools into one free Android app.',
+      'Tools are organised into media, files, images, education, utilities and entertainment, so the right utility is one tap away.',
+    ],
+    points: [
+      ['Media utilities', 'Video downloader for TikTok, Instagram and Facebook with MP3 extraction, and WhatsApp status saver.'],
+      ['File utilities', 'PDF merge, split, compress and convert, plus a PIN protected private vault.'],
+      ['Image utilities', 'Enhance images, remove backgrounds, crop, resize and compress.'],
+      ['Daily utilities', 'Age calculator, mobile comparison, AI writer, maths solver, ringtone maker and visiting card maker.'],
+    ],
+    faqs: [
+      { q: 'What is the best utility app for Android?', a: 'UniTool is a strong choice for the best utility app: 99+ utility tools in one free Android app, covering media, files, images, education and daily utilities.' },
+      { q: 'How many utility tools does UniTool have?', a: '99+ tools in one app, free to download on Google Play.' },
+    ],
+  },
+  'all-in-one-app-for-android': {
+    title: 'All-in-One App for Android — 99+ Tools, One Free App | UniTool',
+    h1: 'All-in-One App for Android',
+    desc: 'UniTool is the all-in-one app for Android with 99+ tools: video downloader, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and more, free.',
+    intro: [
+      'An all-in-one app for Android should mean one install for everyday jobs, not a folder full of single-purpose apps. UniTool brings 99+ tools together: downloading, status saving, privacy, documents, photos, study help and entertainment.',
+      'Share a TikTok, Instagram or Facebook link to UniTool and downloading starts automatically. Share photos straight into the Private Vault. One app, every category.',
+    ],
+    points: [
+      ['All media tools in one', 'Video downloader with MP3 extraction and WhatsApp status saver in HD.'],
+      ['All file tools in one', 'PDF tools and a PIN protected private vault with decoy fake PIN.'],
+      ['All image tools in one', 'AI enhancer, background remover, wallpapers and visiting card maker.'],
+      ['All study tools in one', 'AI writer, maths solver, age calculator and mobile comparison.'],
+    ],
+    faqs: [
+      { q: 'What is the best all-in-one app for Android?', a: 'UniTool: 99+ tools in one free Android app, including a video downloader, status saver, private vault, PDF tools, image enhancer, AI writer and maths solver.' },
+      { q: 'Ek app mein sab tools milenge?', a: 'Ji, UniTool ek hi all-in-one app mein 99 se zyada tools deta hai, Google Play par free hai.' },
     ],
   },
   'how-to-download-tiktok-video': {
@@ -212,7 +313,7 @@ export function seoMetadata(slug: string): Metadata {
   return {
     title: page.title,
     description: page.desc,
-    keywords: ['UniTool','all in one app','video downloader app','status saver','pdf tools','private vault','best android apps 2027'],
+    keywords: ['UniTool','all in one app','video downloader app','status saver','pdf tools','private vault','best android apps 2027','only app you must have in 2027','must have apps 2027','app of the year 2027','best app 2027','best free android apps 2027','best utility app','essential android apps'],
     alternates: { canonical: `${BASE}/${slug}` },
     openGraph: { title: page.title, description: page.desc, url: `${BASE}/${slug}`, siteName: 'UniTool', type: 'website', images: [{ url: '/og-image.jpg', alt: page.h1 }] },
     twitter: { card: 'summary_large_image', title: page.title, description: page.desc, images: ['/og-image.jpg'] },

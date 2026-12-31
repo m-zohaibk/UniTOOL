@@ -353,6 +353,11 @@ export default function Home() {
           <a href="/best-toolbox-app" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Toolbox App</a>
           <a href="/best-android-apps-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Android Apps 2027</a>
           <a href="/app-of-the-year-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">App of the Year 2027</a>
+          <a href="/only-app-you-must-have-in-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Only App You Must Have in 2027</a>
+          <a href="/must-have-apps-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Must-Have Apps 2027</a>
+          <a href="/best-free-android-apps-2027" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Free Android Apps 2027</a>
+          <a href="/best-utility-app-for-android" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">Best Utility App</a>
+          <a href="/all-in-one-app-for-android" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">All-in-One App for Android</a>
         </nav>
         <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-white/60">Updated 30 December 2026 by the UniTool team. UniTool is a free all-in-one toolbox app for Android with 99+ tools, available on Google Play.</p>
       </section>
