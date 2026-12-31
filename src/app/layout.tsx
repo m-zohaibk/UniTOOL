@@ -4,8 +4,8 @@ import { Toaster } from "@/components/ui/toaster";
 
 const baseUrl = 'https://unitool.qzz.io';
 const playUrl = 'https://play.google.com/store/apps/details?id=com.unitool.ai';
-const title = 'UniTool — Best All-in-One Toolbox App for Android | 99+ Tools in One App';
-const description = 'UniTool is one of the best all-in-one toolbox apps for Android in 2026: 99+ tools in one free app including TikTok, Instagram and Facebook video downloader with share to download, WhatsApp status saver, private vault, PDF tools, image enhancer, AI writer and maths solver. Download free on Google Play.';
+const title = 'UniTool: Video Downloader & All-in-One App — 99+ Free Tools';
+const description = 'Free all-in-one Android app with 99+ tools: TikTok, Instagram & Facebook video downloader, WhatsApp status saver, private vault, PDF tools and image enhancer.';
 
 const sameAs = [
   'https://www.instagram.com/unitoolapp/',
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     'private media vault', 'hide photos and videos', 'PDF tools', 'merge PDF',
     'split PDF', 'compress PDF', 'PDF to Word', 'image enhancer', 'background remover',
     'AI writer', 'maths solver', 'HD wallpapers', 'ringtone maker', 'utility app',
-    'toolbox app', 'Android tools app',
+    'toolbox app', 'Android tools app', 'app to download videos', 'download videos app', 'all tools in one app', 'free toolbox app', 'whatsapp status downloader', 'pdf converter app', 'hide photos app', 'photo enhancer app', 'best android apps 2027', 'app of the year 2027',
   ],
   alternates: { canonical: baseUrl },
   robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
@@ -64,23 +64,19 @@ export default function RootLayout({
     alternateName: 'UniTool: All in One Toolbox',
     operatingSystem: 'Android',
     applicationCategory: 'UtilitiesApplication',
-    softwareVersion: '1.8.21',
     url: baseUrl,
     downloadUrl: playUrl,
     installUrl: playUrl,
     description,
     image: `${baseUrl}/og-image.jpg`,
     screenshot: [
-      `${baseUrl}/screenshots/premium_home.webp`,
-      `${baseUrl}/screenshots/01_home.webp`,
-      `${baseUrl}/screenshots/02_enhance.webp`,
-      `${baseUrl}/screenshots/03_video.webp`,
-      `${baseUrl}/screenshots/04_pdf.webp`,
-      `${baseUrl}/screenshots/05_image_tools.webp`,
-      `${baseUrl}/screenshots/06_status.webp`,
-      `${baseUrl}/screenshots/07_vault.webp`,
-      `${baseUrl}/screenshots/08_games.webp`,
-                                              ],
+      `${baseUrl}/screenshots/cat_home_light.webp`,
+      `${baseUrl}/screenshots/cat_media.webp`,
+      `${baseUrl}/screenshots/cat_image.webp`,
+      `${baseUrl}/screenshots/cat_file.webp`,
+      `${baseUrl}/screenshots/cat_education.webp`,
+      `${baseUrl}/screenshots/cat_home_dark.webp`,
+    ],
     featureList: [
       'Video Saver — TikTok, Instagram, Facebook video downloader with MP3',
       'WhatsApp Status Saver',

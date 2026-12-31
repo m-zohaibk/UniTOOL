@@ -1,9 +1,13 @@
+import type { Metadata } from 'next';
 
 import { ArrowLeft, Shield, Mail, Info, Eye, Lock, Globe } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
+
+export const metadata: Metadata = { title: 'Privacy Policy | UniTool', description: 'How UniTool handles your data, permissions and privacy on Android.', alternates: { canonical: 'https://unitool.qzz.io/privacy' } };
+
 
 export default function PrivacyPage() {
   const lastUpdated = "June 12, 2026";

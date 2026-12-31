@@ -127,6 +127,84 @@ export const SEO_PAGES: Record<string, Page> = {
       { q: 'Is the UniTool toolbox free?', a: 'Yes, UniTool is free to download on Google Play, with an optional premium plan that removes ads.' },
     ],
   },
+  'how-to-download-tiktok-video': {
+    title: 'How to Download TikTok, Instagram & Facebook Videos on Android | UniTool',
+    h1: 'How to Download TikTok, Instagram and Facebook Videos',
+    desc: 'Step by step: download TikTok, Instagram and Facebook videos in HD or MP3 on Android by sharing the link to UniTool. Free video downloader app.',
+    intro: [
+      'The easiest way to download a TikTok, Instagram or Facebook video on Android is the share method: tap Share on the video, choose Download video for UniTool, and the link is pasted and searched automatically. You only pick MP4 quality or MP3 audio.',
+      'You can also copy the link and paste it inside UniTool Video Saver. Only download videos you own or have permission to save. YouTube downloading is not supported in UniTool.',
+    ],
+    points: [
+      ['Step 1: Share the video', 'In TikTok, Instagram or Facebook, tap Share on the video you want to keep.'],
+      ['Step 2: Choose UniTool', 'Select Download video in the share sheet. UniTool opens the downloader with your link ready.'],
+      ['Step 3: Pick MP4 or MP3', 'Choose the video quality, or MP3 if you only need the audio.'],
+      ['Step 4: Watch offline', 'The file saves to your phone, ready without internet or data.'],
+    ],
+    faqs: [
+      { q: 'How do I download a TikTok video on Android?', a: 'Tap Share on the TikTok video, choose Download video for UniTool, pick MP4 quality, and the video saves to your phone.' },
+      { q: 'Can I download Instagram reels and Facebook videos too?', a: 'Yes, the same share method works for Instagram and Facebook videos in UniTool.' },
+      { q: 'Can I save only the audio as MP3?', a: 'Yes, choose MP3 from the format list to extract audio from the same link.' },
+    ],
+  },
+  'how-to-save-whatsapp-status': {
+    title: 'How to Save WhatsApp Status Photos & Videos in HD | UniTool',
+    h1: 'How to Save WhatsApp Status in HD',
+    desc: 'Save WhatsApp status photos and videos before they disappear in 24 hours. Step by step guide using UniTool Status Saver, free for Android.',
+    intro: [
+      'WhatsApp statuses disappear after 24 hours, but you can save them in original HD quality. View the status in WhatsApp first, then open UniTool Status Saver and tap save.',
+      'This works for WhatsApp and WhatsApp Business, for both photo and video statuses, without screenshots or quality loss.',
+    ],
+    points: [
+      ['Step 1: View the status', 'Open WhatsApp and watch the status fully so it loads on your phone.'],
+      ['Step 2: Open Status Saver', 'Open UniTool and tap Status Saver in Media Tools.'],
+      ['Step 3: Tap save', 'Save the photo or video straight to your gallery.'],
+      ['Keep it private', 'Move saved statuses into the UniTool Private Vault if you want them hidden.'],
+    ],
+    faqs: [
+      { q: 'How do I save a WhatsApp status video?', a: 'View it in WhatsApp, open UniTool Status Saver, and tap save. It is saved to your gallery in HD.' },
+      { q: 'Does the other person know I saved their status?', a: 'WhatsApp does not notify anyone when a status is saved with a status saver app.' },
+    ],
+  },
+  'how-to-merge-pdf-on-phone': {
+    title: 'How to Merge PDF Files on Your Phone Free | UniTool',
+    h1: 'How to Merge PDF Files on Android',
+    desc: 'Merge, split, compress and convert PDF files on your Android phone free with UniTool PDF Tools. No computer and no website upload needed.',
+    intro: [
+      'Merging PDF files on a phone takes under a minute: open UniTool PDF Tools, choose merge, select your files in order, and save one combined PDF.',
+      'The same tools split pages, compress large PDFs for email, and convert PDF to Word, all on the device.',
+    ],
+    points: [
+      ['Step 1: Open PDF Tools', 'Find PDF Tools in UniTool File Tools category.'],
+      ['Step 2: Select files', 'Pick the PDFs in the order you want them joined.'],
+      ['Step 3: Merge and save', 'Tap merge and save the combined file.'],
+      ['More PDF jobs', 'Split, compress, lock and convert PDF to Word from the same screen.'],
+    ],
+    faqs: [
+      { q: 'How do I merge PDF files on Android for free?', a: 'Open UniTool PDF Tools, choose merge, select your PDFs in order, and save one combined file. UniTool is free on Google Play.' },
+      { q: 'Can I compress a PDF before emailing it?', a: 'Yes, UniTool PDF Tools include compress, split and PDF to Word conversion.' },
+    ],
+  },
+  'how-to-hide-photos-on-android': {
+    title: 'How to Hide Photos & Videos on Android with a PIN | UniTool',
+    h1: 'How to Hide Photos and Videos on Android',
+    desc: 'Hide photos, videos and files behind a PIN with a decoy fake PIN using UniTool Private Vault. Free photo vault inside the 99+ tools app.',
+    intro: [
+      'To hide photos on Android, move them into a PIN protected vault so they disappear from the gallery. In UniTool, share any photo or file and choose Add to Private Vault, then unlock with your PIN.',
+      'A decoy fake PIN opens an empty vault if someone forces you to unlock, and a backup recovery code protects you if you forget your PIN.',
+    ],
+    points: [
+      ['Step 1: Set your PIN', 'Open Private Vault in UniTool and create your PIN.'],
+      ['Step 2: Add media', 'Add photos and videos, or share them to Add to Private Vault from the gallery.'],
+      ['Step 3: Hidden from gallery', 'Vault files no longer appear in your gallery or file manager.'],
+      ['Decoy protection', 'A second fake PIN opens an empty decoy vault.'],
+    ],
+    faqs: [
+      { q: 'How do I hide photos on Android?', a: 'Open UniTool Private Vault, set a PIN, and move photos and videos into the vault. They disappear from the gallery.' },
+      { q: 'What if I forget my vault PIN?', a: 'UniTool gives a backup recovery code when you set up the vault, so keep it safe.' },
+    ],
+  },
+
 };
 
 export function seoMetadata(slug: string): Metadata {
@@ -134,6 +212,7 @@ export function seoMetadata(slug: string): Metadata {
   return {
     title: page.title,
     description: page.desc,
+    keywords: ['UniTool','all in one app','video downloader app','status saver','pdf tools','private vault','best android apps 2027'],
     alternates: { canonical: `${BASE}/${slug}` },
     openGraph: { title: page.title, description: page.desc, url: `${BASE}/${slug}`, siteName: 'UniTool', type: 'website', images: [{ url: '/og-image.jpg', alt: page.h1 }] },
     twitter: { card: 'summary_large_image', title: page.title, description: page.desc, images: ['/og-image.jpg'] },

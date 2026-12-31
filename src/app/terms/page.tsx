@@ -1,7 +1,11 @@
+import type { Metadata } from 'next';
 import { Layout, ArrowLeft, FileText, Mail, ShieldCheck, AlertCircle } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
+
+export const metadata: Metadata = { title: 'Terms of Use | UniTool', description: 'Terms of use for the UniTool Android app and website.', alternates: { canonical: 'https://unitool.qzz.io/terms' } };
+
 
 export default function TermsPage() {
   const lastUpdated = "June 12, 2026";

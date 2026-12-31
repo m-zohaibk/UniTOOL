@@ -265,6 +265,27 @@ const PAGES: Record<string, { title: string; h1: string; desc: string; img: stri
   },
 };
 
+
+// Unique search-intent content per tool: how people actually search, steps and related tools.
+const EXTRA: Record<string, { keywords: string[]; steps: string[]; unique: string; related: string[] }> = {
+  'video-downloader': { keywords: ['video downloader app','app to download videos','tiktok video downloader','instagram video downloader','facebook video downloader','download mp3 from video'], steps: ['Copy the TikTok, Instagram or Facebook video link, or tap Share in that app.','Choose Download video for UniTool in the share sheet, or paste the link in Video Saver.','Wait for the format list, then pick MP4 quality or MP3 audio yourself.','Tap download and the file saves to your phone.'], unique: 'People search for a video downloader app when a clip they love might be deleted, when they want to watch offline, or when they only need the audio as MP3. UniTool covers all three from one link, and the share-to-download flow means you do not even copy and paste: share the video to UniTool and the link is pasted and searched automatically.', related: ['status-saver','all-in-one-downloader','social-downloader','private-vault'] },
+  'status-saver': { keywords: ['whatsapp status saver','status downloader','save whatsapp status','status saver app'], steps: ['Open WhatsApp and view the status photo or video fully.','Open UniTool Status Saver.','Tap save on the status you want.','Find it in your gallery, even after 24 hours.'], unique: 'WhatsApp statuses disappear after 24 hours, which is why status saver is one of the most searched utility tools. UniTool saves the original photo or video file instead of a screenshot, so quality stays HD and videos keep their sound.', related: ['video-downloader','private-vault','wallpaper-app','ringtone-maker'] },
+  'pdf-tools': { keywords: ['pdf tools app','pdf converter app','merge pdf','split pdf','compress pdf','pdf to word'], steps: ['Open UniTool PDF Tools and choose merge, split, compress or convert.','Pick your PDF file from the phone.','Set pages or quality if asked, then tap process.','Save or share the finished PDF.'], unique: 'Students merge assignment pages, office users compress PDFs before emailing, and everyone needs PDF to Word when a document must be edited. UniTool does these jobs on the phone, so there is no need to upload private documents to random websites.', related: ['pdf-merger','private-vault','ai-writer','enhance-images'] },
+  'enhance-images': { keywords: ['photo enhancer app','enhance image quality','ai image enhancer','make photo hd'], steps: ['Open Enhance Images in UniTool.','Pick a blurry or low quality photo.','Let the enhancer sharpen and upscale it.','Save the HD result to your gallery.'], unique: 'Old family photos, cropped screenshots and compressed WhatsApp images all lose detail. An AI enhancer rebuilds sharpness so faces and text look clear again, which is why photo enhancer searches keep growing.', related: ['image-enhancer','background-remover','wallpaper-app','visiting-card-maker'] },
+  'private-vault': { keywords: ['hide photos app','private vault app','photo vault','lock photos and videos'], steps: ['Open Private Vault and set your PIN.','Add photos, videos or files, or share them to Add to Private Vault.','They disappear from the gallery and stay behind your PIN.','Use the decoy fake PIN or backup code if needed.'], unique: 'A photo vault is searched by anyone who shares their phone with family or friends. UniTool adds a decoy fake PIN that opens an empty vault, so even forced unlocking does not reveal your real private files.', related: ['video-downloader','status-saver','pdf-tools','enhance-images'] },
+  'all-in-one-downloader': { keywords: ['all in one downloader','all video downloader','social media downloader'], steps: ['Copy any TikTok, Instagram or Facebook link.','Paste it in UniTool Video Saver or share it to UniTool.','Pick MP4 or MP3 from the list.','Download and watch offline.'], unique: 'Instead of a separate downloader for every platform, one all-in-one downloader handles TikTok, Instagram and Facebook links in the same place, with MP3 extraction for audio-only saves.', related: ['video-downloader','social-downloader','status-saver','ringtone-maker'] },
+  'social-downloader': { keywords: ['social media video downloader','download social media videos','video saver app'], steps: ['Find the social media video you want to keep.','Tap Share and choose Download video for UniTool.','Select MP4 quality or MP3.','The video saves to your device.'], unique: 'Social videos get deleted, accounts go private and data runs out. A social downloader keeps your own and permitted videos available offline, in HD, without a computer.', related: ['video-downloader','all-in-one-downloader','status-saver','private-vault'] },
+  'image-enhancer': { keywords: ['image enhancer','enhance photo quality','ai photo enhancer','upscale image'], steps: ['Open Image Enhancer in UniTool.','Choose the photo to improve.','Apply enhancement and compare the result.','Save the sharper HD image.'], unique: 'Product sellers, students and creators all search for an image enhancer when a photo looks soft or pixelated. UniTool sharpens detail on the phone, next to background remover and other image tools.', related: ['enhance-images','background-remover','visiting-card-maker','wallpaper-app'] },
+  'pdf-merger': { keywords: ['merge pdf','pdf merger app','combine pdf files','join pdf'], steps: ['Open PDF Tools in UniTool and choose merge.','Select the PDF files in order.','Tap merge and wait a few seconds.','Save one combined PDF.'], unique: 'Merging PDFs is a daily need for assignments, scanned documents and office reports. UniTool combines files in your chosen order directly on Android, and the same screen offers split, compress and PDF to Word.', related: ['pdf-tools','ai-writer','private-vault','maths-solver'] },
+  'background-remover': { keywords: ['background remover','remove photo background','transparent background','bg remover app'], steps: ['Open Background Remover in UniTool.','Pick a photo with a clear subject.','The background is removed automatically.','Save the cutout for designs or product photos.'], unique: 'Sellers need clean product photos, students need transparent images for projects, and creators need stickers and thumbnails. A background remover does in seconds what manual editing takes minutes to do.', related: ['enhance-images','image-enhancer','visiting-card-maker','wallpaper-app'] },
+  'ringtone-maker': { keywords: ['ringtone maker','make ringtone','custom ringtone app','name ringtone'], steps: ['Open Ringtone Maker in UniTool.','Pick an audio file or create a name ringtone.','Trim the best part.','Set it as your ringtone.'], unique: 'A custom ringtone makes your phone recognisable in a crowd. UniTool lets you cut your favourite audio or generate a ringtone with your name, without a computer.', related: ['video-downloader','wallpaper-app','status-saver','age-calculator'] },
+  'wallpaper-app': { keywords: ['hd wallpaper app','4k wallpapers','mobile wallpaper download','wallpaper app'], steps: ['Open Wallpapers in UniTool.','Browse HD and 4K categories.','Preview on your screen size.','Set as home or lock screen.'], unique: 'A fresh wallpaper is the fastest way to make an old phone feel new. UniTool includes HD and 4K wallpapers sized for modern Android screens.', related: ['enhance-images','ringtone-maker','status-saver','background-remover'] },
+  'maths-solver': { keywords: ['maths solver app','solve maths step by step','math problem solver','calculator app'], steps: ['Open Maths Solver in UniTool.','Type the maths question.','Read the step by step solution.','Practise similar questions to learn the method.'], unique: 'Students search for a maths solver when homework gets stuck. Step by step solutions teach the method instead of only giving the final answer, which helps in exams.', related: ['ai-writer','age-calculator','pdf-tools','visiting-card-maker'] },
+  'ai-writer': { keywords: ['ai writer app','essay writer','caption generator','paraphrase tool','grammar checker'], steps: ['Open AI Writer in UniTool.','Choose essay, letter, caption or paraphrase.','Enter your topic or text.','Edit the draft and copy or share it.'], unique: 'Blank page fear is real for essays, letters and captions. An AI writer gives a first draft in seconds that you then make your own, which is why it is among the most searched study tools.', related: ['maths-solver','pdf-tools','visiting-card-maker','age-calculator'] },
+  'age-calculator': { keywords: ['age calculator','calculate exact age','date of birth calculator','how old am i'], steps: ['Open Age Calculator in UniTool.','Enter your date of birth.','See exact age in years, months and days.','Check days until your next birthday.'], unique: 'Forms, admissions and job applications ask exact age, and mental maths gets it wrong. An age calculator gives years, months and days instantly from your date of birth.', related: ['maths-solver','ai-writer','visiting-card-maker','ringtone-maker'] },
+  'visiting-card-maker': { keywords: ['visiting card maker','business card maker','create business card','card design app'], steps: ['Open Visiting Card Maker in UniTool.','Add your name, job and contact details.','Pick a design you like.','Save or share your card image.'], unique: 'Small business owners and freelancers need a visiting card without paying a designer for every change. UniTool creates a clean business card on the phone, ready to share on WhatsApp.', related: ['background-remover','enhance-images','ai-writer','pdf-tools'] },
+};
+
 export function generateStaticParams() {
   return Object.keys(PAGES).map((slug) => ({ slug }));
 }
@@ -276,6 +297,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   return {
     title: page.title,
     description: page.desc,
+    keywords: EXTRA[slug]?.keywords,
     alternates: { canonical: `${BASE}/tools/${slug}` },
     openGraph: { title: page.title, description: page.desc, url: `${BASE}/tools/${slug}`, siteName: 'UniTool', type: 'website', images: [{ url: page.img, alt: page.alt }] },
     twitter: { card: 'summary_large_image', title: page.title, description: page.desc, images: [page.img] },
@@ -293,6 +315,14 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
       { '@type': 'ListItem', position: 2, name: page.h1, item: `${BASE}/tools/${slug}` },
     ],
   };
+  const extra = EXTRA[slug];
+  const appSchema = {
+    '@context': 'https://schema.org', '@type': 'SoftwareApplication',
+    name: `UniTool ${page.h1}`, operatingSystem: 'Android', applicationCategory: 'UtilitiesApplication',
+    url: `${BASE}/tools/${slug}`, downloadUrl: PLAY_URL, description: page.desc,
+    image: `${BASE}${page.img}`,
+    offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
+  };
   const faqSchema = {
     '@context': 'https://schema.org', '@type': 'FAQPage',
     mainEntity: page.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
@@ -301,6 +331,7 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
     <main className="relative min-h-screen overflow-x-clip">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumb) }} />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(appSchema) }} />
       <div className="aurora" aria-hidden><span className="aurora-orb" /></div>
       <section className="relative mx-auto max-w-4xl px-4 pb-20 pt-16">
         <nav aria-label="Breadcrumb" className="text-sm text-white/55">
@@ -322,6 +353,14 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
         {page.body.map((para) => (
           <p key={para.slice(0, 24)} className="mt-6 leading-relaxed text-white/75">{para}</p>
         ))}
+        {extra && (<>
+          <h2 className="mt-14 text-3xl font-bold tracking-tight">How to use {page.h1}</h2>
+          <ol className="mt-6 list-decimal space-y-3 pl-6 leading-relaxed text-white/75">
+            {extra.steps.map((step) => <li key={step}>{step}</li>)}
+          </ol>
+          <h2 className="mt-12 text-3xl font-bold tracking-tight">Why people search for this tool</h2>
+          <p className="mt-5 leading-relaxed text-white/75">{extra.unique}</p>
+        </>)}
         <a href={PLAY_URL} target="_blank" rel="noopener noreferrer"
           className="btn-glow mt-10 inline-flex items-center gap-2.5 rounded-2xl bg-gradient-to-r from-indigo-500 via-violet-500 to-fuchsia-500 px-7 py-3.5 font-semibold text-white shadow-2xl shadow-indigo-600/40 transition hover:scale-[1.04]">
           Download UniTool Free on Google Play — Android App
@@ -336,12 +375,12 @@ export default async function ToolPage({ params }: { params: Promise<{ slug: str
           ))}
         </div>
         <nav aria-label="More UniTool tools" className="mt-14 flex flex-wrap gap-3 text-sm font-medium">
-          {Object.entries(PAGES).filter(([s]) => s !== slug).map(([s, p]) => (
+          {[...(extra?.related ?? []), ...Object.keys(PAGES).filter((s) => s !== slug && !(extra?.related ?? []).includes(s))].map((s) => { const p = PAGES[s]; return (
             <a key={s} href={`/tools/${s}`} className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">{p.h1}</a>
-          ))}
+          ); })}
           <a href="/" className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">All 99+ Tools</a>
         </nav>
-        <p className="mt-10 text-xs text-white/40">Updated 30 December 2026 by the UniTool team.</p>
+        <p className="mt-10 text-xs text-white/40">Updated 31 December 2026 by the UniTool team.</p>
       </section>
     </main>
   );

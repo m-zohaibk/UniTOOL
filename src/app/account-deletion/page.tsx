@@ -1,9 +1,13 @@
+import type { Metadata } from 'next';
 
 import { Layout, ArrowLeft, UserX, Mail } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import Image from "next/image";
+
+export const metadata: Metadata = { title: 'Delete Your UniTool Account', description: 'How to request deletion of your UniTool account and associated data.', alternates: { canonical: 'https://unitool.qzz.io/account-deletion' } };
+
 
 export default function AccountDeletionPage() {
   const logoUrl = "https://i.postimg.cc/wTbXkjTg/unnamed.webp";
