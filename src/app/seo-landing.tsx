@@ -16,15 +16,14 @@ const TOOL_LINKS: [string, string][] = [
 ];
 
 const SHOTS: [string, string, string][] = [
-  ['/screenshots/premium_home.webp', 'UniTool premium ivory navy gold home screen Cormorant Garamond 99 plus tools', 'Premium Home'],
-  ['/screenshots/01_home.webp', 'UniTool best all in one app home screen 99 plus tools Android', '99+ Tools in One App'],
-  ['/screenshots/02_enhance.webp', 'UniTool enhance images AI photo enhancer HD quality', 'Enhance Images'],
-  ['/screenshots/03_video.webp', 'UniTool video social downloader TikTok Instagram Facebook MP3', 'Video Social Downloader'],
-  ['/screenshots/04_pdf.webp', 'UniTool PDF tools merge split compress convert Android', 'PDF Tools'],
-  ['/screenshots/05_image_tools.webp', 'UniTool image tools background remover compress resize', 'Image Tools'],
-  ['/screenshots/06_status.webp', 'UniTool WhatsApp status saver download status HD', 'Status Saver'],
-  ['/screenshots/07_vault.webp', 'UniTool private vault hide photos videos PIN', 'Private Vault'],
-  ['/screenshots/08_games.webp', 'UniTool play games instant mini games free Android', 'Play Games'],
+  ['/screenshots/cat_home_light.webp', 'UniTool app of the year 2027 candidate home screen 99 plus tools premium design', 'Premium Home'],
+  ['/screenshots/cat_media.webp', 'UniTool media tools video downloader status saver share to download', 'Media Tools'],
+  ['/screenshots/cat_image.webp', 'UniTool image and design tools enhance images background remover', 'Image and Design'],
+  ['/screenshots/cat_file.webp', 'UniTool file tools PDF tools private vault PIN lock', 'File Tools and Vault'],
+  ['/screenshots/cat_education.webp', 'UniTool education tools AI writer maths solver', 'Education'],
+  ['/screenshots/cat_utility.webp', 'UniTool utility tools age calculator mobile comparison', 'Utility Tools'],
+  ['/screenshots/cat_entertainment.webp', 'UniTool entertainment ringtone maker games wallpapers', 'Entertainment'],
+  ['/screenshots/cat_home_dark.webp', 'UniTool dark mode premium navy gold home screen', 'Dark Mode'],
 ];
 
 type Page = { title: string; h1: string; desc: string; intro: string[]; points: [string, string][]; faqs: { q: string; a: string }[] };
@@ -62,6 +61,7 @@ export const SEO_PAGES: Record<string, Page> = {
       ['One app, 99+ tools', 'Video downloader, status saver, private vault, PDF tools, image enhancer, AI writer, maths solver, wallpapers, ringtones and games in a single install.'],
       ['Replaces dozens of apps', 'One toolbox instead of many single-purpose apps means less storage used and fewer updates to manage.'],
       ['Built for everyday jobs', 'Downloading a status before it disappears, merging a PDF for class, enhancing a photo, hiding private media: daily tasks, one tap away.'],
+      ['Share to download, share to vault', 'Share a TikTok, Instagram or Facebook link to UniTool and downloading starts automatically. Share photos and files straight into the Private Vault.'],
       ['Free to try', 'Published on Google Play and free to download, so anyone can test it before deciding.'],
     ],
     faqs: [
@@ -231,7 +231,7 @@ export default function SeoLanding({ slug }: { slug: string }) {
             <a key={s} href={`/${s}`} className="rounded-full border border-white/15 bg-white/5 px-5 py-2.5 transition hover:bg-white/10">{p.h1}</a>
           ))}
         </nav>
-        <p className="mt-10 text-xs text-white/40">Updated 30 December 2026 by the UniTool team. UniTool has not won an official app of the year award; these pages present its features honestly so you can compare and decide.</p>
+        <p className="mt-10 text-xs text-white/40">Updated 31 December 2026 by the UniTool team. UniTool has not won an official app of the year award; these pages present its features honestly so you can compare and decide.</p>
       </section>
     </main>
   );
